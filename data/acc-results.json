@@ -47337,6 +47337,744 @@
           "hasMandatoryPitstopIssue": true
         }
       ]
+    },
+    {
+      "id": "261203_213518_R",
+      "game": "ACC",
+      "sourceFile": "261203_213518_R.json",
+      "category": "PRO",
+      "sessionDate": "3 Dec",
+      "sessionType": "R",
+      "sessionName": "Race",
+      "trackName": "mount_panorama",
+      "serverName": "SimPlay Motorsport sponsored by Designed Manchester",
+      "raceWeekendIndex": 0,
+      "isWetSession": false,
+      "fastestLapDriver": "Patrick Leger\nSimPlay Racing",
+      "fastestLapTime": "2:01.982",
+      "penaltyCount": 2,
+      "standings": [
+        {
+          "position": 1,
+          "classPosition": 1,
+          "driverClass": "Gold",
+          "raceNumber": 117,
+          "driver": "Robert Smith\nIndependent",
+          "allDrivers": [
+            "Robert Smith\nIndependent"
+          ],
+          "car": "Ford Mustang GT3 (GT3)",
+          "teamName": null,
+          "laps": 8,
+          "bestLap": "2:02.870",
+          "bestLapMs": 122870,
+          "lastLap": "2:02.950",
+          "referenceTimeMs": 1042477,
+          "gap": "-",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 2,
+          "classPosition": 1,
+          "driverClass": "Platinum",
+          "raceNumber": 9,
+          "driver": "Patrick Leger\nSimPlay Racing",
+          "allDrivers": [
+            "Patrick Leger\nSimPlay Racing"
+          ],
+          "car": "Ford Mustang GT3 (GT3)",
+          "teamName": null,
+          "laps": 8,
+          "bestLap": "2:01.982",
+          "bestLapMs": 121982,
+          "lastLap": "2:02.675",
+          "referenceTimeMs": 1044260,
+          "gap": "+1.783",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 3,
+          "classPosition": 2,
+          "driverClass": "Gold",
+          "raceNumber": 107,
+          "driver": "Przemek Wolski\nGreasy Banditz Racing",
+          "allDrivers": [
+            "Przemek Wolski\nGreasy Banditz Racing"
+          ],
+          "car": "BMW M4 GT3 (GT3)",
+          "teamName": null,
+          "laps": 8,
+          "bestLap": "2:03.467",
+          "bestLapMs": 123467,
+          "lastLap": "2:05.090",
+          "referenceTimeMs": 1051798,
+          "gap": "+9.321",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 4,
+          "classPosition": 2,
+          "driverClass": "Platinum",
+          "raceNumber": 451,
+          "driver": "Jack McKenzie\nSleepyLizard Racing",
+          "allDrivers": [
+            "Jack McKenzie\nSleepyLizard Racing"
+          ],
+          "car": "Nissan GT-R Nismo GT3 2018 (GT3)",
+          "teamName": null,
+          "laps": 8,
+          "bestLap": "2:03.527",
+          "bestLapMs": 123527,
+          "lastLap": "2:52.810",
+          "referenceTimeMs": 1053042,
+          "gap": "+10.565",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 5,
+          "classPosition": 3,
+          "driverClass": "Gold",
+          "raceNumber": 5,
+          "driver": "Mateusz Migga\nMomentum Banditz",
+          "allDrivers": [
+            "Mateusz Migga\nMomentum Banditz"
+          ],
+          "car": "Mercedes-AMG GT3 2020 (GT3)",
+          "teamName": null,
+          "laps": 8,
+          "bestLap": "2:04.735",
+          "bestLapMs": 124735,
+          "lastLap": "2:05.082",
+          "referenceTimeMs": 1053413,
+          "gap": "+10.936",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 6,
+          "classPosition": 4,
+          "driverClass": "Gold",
+          "raceNumber": 34,
+          "driver": "Adam Holczer\nIndependent",
+          "allDrivers": [
+            "Adam Holczer\nIndependent"
+          ],
+          "car": "McLaren 720S GT3 Evo 2023 (GT3)",
+          "teamName": null,
+          "laps": 8,
+          "bestLap": "2:04.567",
+          "bestLapMs": 124567,
+          "lastLap": "2:06.547",
+          "referenceTimeMs": 1057213,
+          "gap": "+14.736",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 7,
+          "classPosition": 5,
+          "driverClass": "Gold",
+          "raceNumber": 94,
+          "driver": "Sam Williams\nTeam SPR",
+          "allDrivers": [
+            "Sam Williams\nTeam SPR"
+          ],
+          "car": "BMW M4 GT3 (GT3)",
+          "teamName": null,
+          "laps": 8,
+          "bestLap": "2:03.785",
+          "bestLapMs": 123785,
+          "lastLap": "2:06.537",
+          "referenceTimeMs": 1064334,
+          "gap": "+21.857",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 8,
+          "classPosition": 6,
+          "driverClass": "Gold",
+          "raceNumber": 7,
+          "driver": "Thomas Cardno\nTeam SPR",
+          "allDrivers": [
+            "Thomas Cardno\nTeam SPR"
+          ],
+          "car": "BMW M4 GT3 (GT3)",
+          "teamName": null,
+          "laps": 8,
+          "bestLap": "2:03.372",
+          "bestLapMs": 123372,
+          "lastLap": "2:19.087",
+          "referenceTimeMs": 1068059,
+          "gap": "+25.582",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 9,
+          "classPosition": 7,
+          "driverClass": "Gold",
+          "raceNumber": 566,
+          "driver": "Benedek Varga\nSimPlay Racing",
+          "allDrivers": [
+            "Benedek Varga\nSimPlay Racing"
+          ],
+          "car": "Ferrari 296 GT3 (GT3)",
+          "teamName": null,
+          "laps": 8,
+          "bestLap": "2:03.307",
+          "bestLapMs": 123307,
+          "lastLap": "2:20.312",
+          "referenceTimeMs": 1069785,
+          "gap": "+27.308",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 10,
+          "classPosition": 8,
+          "driverClass": "Gold",
+          "raceNumber": 31,
+          "driver": "Damian Hibbs\nGreasy Banditz Racing",
+          "allDrivers": [
+            "Damian Hibbs\nGreasy Banditz Racing"
+          ],
+          "car": "McLaren 720S GT3 Evo 2023 (GT3)",
+          "teamName": null,
+          "laps": 8,
+          "bestLap": "2:04.440",
+          "bestLapMs": 124440,
+          "lastLap": "2:22.452",
+          "referenceTimeMs": 1070560,
+          "gap": "+28.083",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 11,
+          "classPosition": 9,
+          "driverClass": "Gold",
+          "raceNumber": 26,
+          "driver": "Andrea Messineo\nGalaxy Racing Team",
+          "allDrivers": [
+            "Andrea Messineo\nGalaxy Racing Team"
+          ],
+          "car": "BMW M4 GT3 (GT3)",
+          "teamName": null,
+          "laps": 8,
+          "bestLap": "2:02.772",
+          "bestLapMs": 122772,
+          "lastLap": "2:22.680",
+          "referenceTimeMs": 1093654,
+          "gap": "+51.177",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 12,
+          "classPosition": 10,
+          "driverClass": "Gold",
+          "raceNumber": 57,
+          "driver": "Lorenzo Mannavola\nGalaxy Racing Team",
+          "allDrivers": [
+            "Lorenzo Mannavola\nGalaxy Racing Team"
+          ],
+          "car": "BMW M4 GT3 (GT3)",
+          "teamName": null,
+          "laps": 6,
+          "bestLap": "2:03.907",
+          "bestLapMs": 123907,
+          "lastLap": "5:01.140",
+          "referenceTimeMs": 1064012,
+          "gap": "+21.535",
+          "hasMandatoryPitstopIssue": false
+        }
+      ]
+    },
+    {
+      "id": "261203_215715_Q",
+      "game": "ACC",
+      "sourceFile": "261203_215715_Q.json",
+      "category": "PRO",
+      "sessionDate": "3 Dec",
+      "sessionType": "Q",
+      "sessionName": "Qualifying",
+      "trackName": "mount_panorama",
+      "serverName": "SimPlay Motorsport sponsored by Designed Manchester",
+      "raceWeekendIndex": 0,
+      "isWetSession": false,
+      "fastestLapDriver": "Patrick Leger\nSimPlay Racing",
+      "fastestLapTime": "2:01.210",
+      "penaltyCount": 0,
+      "standings": [
+        {
+          "position": 1,
+          "classPosition": 1,
+          "driverClass": "Platinum",
+          "raceNumber": 9,
+          "driver": "Patrick Leger\nSimPlay Racing",
+          "allDrivers": [
+            "Patrick Leger\nSimPlay Racing"
+          ],
+          "car": "Ford Mustang GT3 (GT3)",
+          "teamName": null,
+          "laps": 4,
+          "bestLap": "2:01.210",
+          "bestLapMs": 121210,
+          "lastLap": "2:01.210",
+          "referenceTimeMs": 121210,
+          "gap": "-",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 2,
+          "classPosition": 1,
+          "driverClass": "Gold",
+          "raceNumber": 7,
+          "driver": "Thomas Cardno\nTeam SPR",
+          "allDrivers": [
+            "Thomas Cardno\nTeam SPR"
+          ],
+          "car": "BMW M4 GT3 (GT3)",
+          "teamName": null,
+          "laps": 4,
+          "bestLap": "2:01.480",
+          "bestLapMs": 121480,
+          "lastLap": "2:01.480",
+          "referenceTimeMs": 121480,
+          "gap": "+0.270",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 3,
+          "classPosition": 2,
+          "driverClass": "Gold",
+          "raceNumber": 26,
+          "driver": "Andrea Messineo\nGalaxy Racing Team",
+          "allDrivers": [
+            "Andrea Messineo\nGalaxy Racing Team"
+          ],
+          "car": "BMW M4 GT3 (GT3)",
+          "teamName": null,
+          "laps": 2,
+          "bestLap": "2:01.977",
+          "bestLapMs": 121977,
+          "lastLap": "2:01.977",
+          "referenceTimeMs": 121977,
+          "gap": "+0.767",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 4,
+          "classPosition": 3,
+          "driverClass": "Gold",
+          "raceNumber": 94,
+          "driver": "Sam Williams\nTeam SPR",
+          "allDrivers": [
+            "Sam Williams\nTeam SPR"
+          ],
+          "car": "BMW M4 GT3 (GT3)",
+          "teamName": null,
+          "laps": 4,
+          "bestLap": "2:02.177",
+          "bestLapMs": 122177,
+          "lastLap": "2:02.177",
+          "referenceTimeMs": 122177,
+          "gap": "+0.967",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 5,
+          "classPosition": 4,
+          "driverClass": "Gold",
+          "raceNumber": 117,
+          "driver": "Robert Smith\nIndependent",
+          "allDrivers": [
+            "Robert Smith\nIndependent"
+          ],
+          "car": "Ford Mustang GT3 (GT3)",
+          "teamName": null,
+          "laps": 4,
+          "bestLap": "2:02.202",
+          "bestLapMs": 122202,
+          "lastLap": "2:02.202",
+          "referenceTimeMs": 122202,
+          "gap": "+0.992",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 6,
+          "classPosition": 5,
+          "driverClass": "Gold",
+          "raceNumber": 5,
+          "driver": "Mateusz Migga\nMomentum Banditz",
+          "allDrivers": [
+            "Mateusz Migga\nMomentum Banditz"
+          ],
+          "car": "Mercedes-AMG GT3 2020 (GT3)",
+          "teamName": null,
+          "laps": 2,
+          "bestLap": "2:02.257",
+          "bestLapMs": 122257,
+          "lastLap": "2:03.250",
+          "referenceTimeMs": 122257,
+          "gap": "+1.047",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 7,
+          "classPosition": 6,
+          "driverClass": "Gold",
+          "raceNumber": 566,
+          "driver": "Benedek Varga\nSimPlay Racing",
+          "allDrivers": [
+            "Benedek Varga\nSimPlay Racing"
+          ],
+          "car": "Ferrari 296 GT3 (GT3)",
+          "teamName": null,
+          "laps": 4,
+          "bestLap": "2:02.627",
+          "bestLapMs": 122627,
+          "lastLap": "2:03.015",
+          "referenceTimeMs": 122627,
+          "gap": "+1.417",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 8,
+          "classPosition": 7,
+          "driverClass": "Gold",
+          "raceNumber": 34,
+          "driver": "Adam Holczer\nIndependent",
+          "allDrivers": [
+            "Adam Holczer\nIndependent"
+          ],
+          "car": "McLaren 720S GT3 Evo 2023 (GT3)",
+          "teamName": null,
+          "laps": 3,
+          "bestLap": "2:02.757",
+          "bestLapMs": 122757,
+          "lastLap": "2:03.167",
+          "referenceTimeMs": 122757,
+          "gap": "+1.547",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 9,
+          "classPosition": 8,
+          "driverClass": "Gold",
+          "raceNumber": 107,
+          "driver": "Przemek Wolski\nGreasy Banditz Racing",
+          "allDrivers": [
+            "Przemek Wolski\nGreasy Banditz Racing"
+          ],
+          "car": "BMW M4 GT3 (GT3)",
+          "teamName": null,
+          "laps": 3,
+          "bestLap": "2:02.785",
+          "bestLapMs": 122785,
+          "lastLap": "2:02.785",
+          "referenceTimeMs": 122785,
+          "gap": "+1.575",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 10,
+          "classPosition": 2,
+          "driverClass": "Platinum",
+          "raceNumber": 451,
+          "driver": "Jack McKenzie\nSleepyLizard Racing",
+          "allDrivers": [
+            "Jack McKenzie\nSleepyLizard Racing"
+          ],
+          "car": "Nissan GT-R Nismo GT3 2018 (GT3)",
+          "teamName": null,
+          "laps": 2,
+          "bestLap": "2:03.072",
+          "bestLapMs": 123072,
+          "lastLap": "2:03.072",
+          "referenceTimeMs": 123072,
+          "gap": "+1.862",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 11,
+          "classPosition": 9,
+          "driverClass": "Gold",
+          "raceNumber": 31,
+          "driver": "Damian Hibbs\nGreasy Banditz Racing",
+          "allDrivers": [
+            "Damian Hibbs\nGreasy Banditz Racing"
+          ],
+          "car": "McLaren 720S GT3 Evo 2023 (GT3)",
+          "teamName": null,
+          "laps": 0,
+          "bestLap": "35791:23.647",
+          "bestLapMs": 2147483647,
+          "lastLap": "35791:23.647",
+          "referenceTimeMs": 2147483647,
+          "gap": "+35789:22.437",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 12,
+          "classPosition": 10,
+          "driverClass": "Gold",
+          "raceNumber": 57,
+          "driver": "Lorenzo Mannavola\nGalaxy Racing Team",
+          "allDrivers": [
+            "Lorenzo Mannavola\nGalaxy Racing Team"
+          ],
+          "car": "BMW M4 GT3 (GT3)",
+          "teamName": null,
+          "laps": 0,
+          "bestLap": "35791:23.647",
+          "bestLapMs": 2147483647,
+          "lastLap": "35791:23.647",
+          "referenceTimeMs": 2147483647,
+          "gap": "+35789:22.437",
+          "hasMandatoryPitstopIssue": false
+        }
+      ]
+    },
+    {
+      "id": "261203_230536_R2",
+      "game": "ACC",
+      "sourceFile": "261203_230536_R2.json",
+      "category": "PRO",
+      "sessionDate": "3 Dec",
+      "sessionType": "R2",
+      "sessionName": "Race 2",
+      "trackName": "mount_panorama",
+      "serverName": "SimPlay Motorsport sponsored by Designed Manchester",
+      "raceWeekendIndex": 0,
+      "isWetSession": false,
+      "fastestLapDriver": "Patrick Leger\nSimPlay Racing",
+      "fastestLapTime": "2:02.052",
+      "penaltyCount": 0,
+      "standings": [
+        {
+          "position": 1,
+          "classPosition": 1,
+          "driverClass": "Gold",
+          "raceNumber": 7,
+          "driver": "Thomas Cardno\nTeam SPR",
+          "allDrivers": [
+            "Thomas Cardno\nTeam SPR"
+          ],
+          "car": "BMW M4 GT3 (GT3)",
+          "teamName": null,
+          "laps": 29,
+          "bestLap": "2:02.412",
+          "bestLapMs": 122412,
+          "lastLap": "2:03.892",
+          "referenceTimeMs": 3629399,
+          "gap": "-",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 2,
+          "classPosition": 2,
+          "driverClass": "Gold",
+          "raceNumber": 5,
+          "driver": "Mateusz Migga\nMomentum Banditz",
+          "allDrivers": [
+            "Mateusz Migga\nMomentum Banditz"
+          ],
+          "car": "Mercedes-AMG GT3 2020 (GT3)",
+          "teamName": null,
+          "laps": 29,
+          "bestLap": "2:02.517",
+          "bestLapMs": 122517,
+          "lastLap": "2:04.472",
+          "referenceTimeMs": 3632356,
+          "gap": "+2.957",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 3,
+          "classPosition": 1,
+          "driverClass": "Platinum",
+          "raceNumber": 9,
+          "driver": "Patrick Leger\nSimPlay Racing",
+          "allDrivers": [
+            "Patrick Leger\nSimPlay Racing"
+          ],
+          "car": "Ford Mustang GT3 (GT3)",
+          "teamName": null,
+          "laps": 29,
+          "bestLap": "2:02.052",
+          "bestLapMs": 122052,
+          "lastLap": "2:16.245",
+          "referenceTimeMs": 3642700,
+          "gap": "+13.301",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 4,
+          "classPosition": 2,
+          "driverClass": "Platinum",
+          "raceNumber": 451,
+          "driver": "Jack McKenzie\nSleepyLizard Racing",
+          "allDrivers": [
+            "Jack McKenzie\nSleepyLizard Racing"
+          ],
+          "car": "Nissan GT-R Nismo GT3 2018 (GT3)",
+          "teamName": null,
+          "laps": 29,
+          "bestLap": "2:03.070",
+          "bestLapMs": 123070,
+          "lastLap": "2:04.447",
+          "referenceTimeMs": 3652718,
+          "gap": "+23.319",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 5,
+          "classPosition": 3,
+          "driverClass": "Gold",
+          "raceNumber": 34,
+          "driver": "Adam Holczer\nIndependent",
+          "allDrivers": [
+            "Adam Holczer\nIndependent"
+          ],
+          "car": "McLaren 720S GT3 Evo 2023 (GT3)",
+          "teamName": null,
+          "laps": 29,
+          "bestLap": "2:02.995",
+          "bestLapMs": 122995,
+          "lastLap": "2:07.215",
+          "referenceTimeMs": 3673000,
+          "gap": "+43.601",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 6,
+          "classPosition": 4,
+          "driverClass": "Gold",
+          "raceNumber": 566,
+          "driver": "Benedek Varga\nSimPlay Racing",
+          "allDrivers": [
+            "Benedek Varga\nSimPlay Racing"
+          ],
+          "car": "Ferrari 296 GT3 (GT3)",
+          "teamName": null,
+          "laps": 29,
+          "bestLap": "2:02.802",
+          "bestLapMs": 122802,
+          "lastLap": "2:04.917",
+          "referenceTimeMs": 3696632,
+          "gap": "+1:07.233",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 7,
+          "classPosition": 5,
+          "driverClass": "Gold",
+          "raceNumber": 117,
+          "driver": "Robert Smith\nIndependent",
+          "allDrivers": [
+            "Robert Smith\nIndependent"
+          ],
+          "car": "Ford Mustang GT3 (GT3)",
+          "teamName": null,
+          "laps": 29,
+          "bestLap": "2:03.370",
+          "bestLapMs": 123370,
+          "lastLap": "2:06.102",
+          "referenceTimeMs": 3700663,
+          "gap": "+1:11.264",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 8,
+          "classPosition": 6,
+          "driverClass": "Gold",
+          "raceNumber": 31,
+          "driver": "Damian Hibbs\nGreasy Banditz Racing",
+          "allDrivers": [
+            "Damian Hibbs\nGreasy Banditz Racing"
+          ],
+          "car": "McLaren 720S GT3 Evo 2023 (GT3)",
+          "teamName": null,
+          "laps": 29,
+          "bestLap": "2:03.427",
+          "bestLapMs": 123427,
+          "lastLap": "2:04.417",
+          "referenceTimeMs": 3708892,
+          "gap": "+1:19.493",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 9,
+          "classPosition": 7,
+          "driverClass": "Gold",
+          "raceNumber": 107,
+          "driver": "Przemek Wolski\nGreasy Banditz Racing",
+          "allDrivers": [
+            "Przemek Wolski\nGreasy Banditz Racing"
+          ],
+          "car": "BMW M4 GT3 (GT3)",
+          "teamName": null,
+          "laps": 28,
+          "bestLap": "2:03.387",
+          "bestLapMs": 123387,
+          "lastLap": "2:06.177",
+          "referenceTimeMs": 3640959,
+          "gap": "+11.560",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 10,
+          "classPosition": 8,
+          "driverClass": "Gold",
+          "raceNumber": 94,
+          "driver": "Sam Williams\nTeam SPR",
+          "allDrivers": [
+            "Sam Williams\nTeam SPR"
+          ],
+          "car": "BMW M4 GT3 (GT3)",
+          "teamName": null,
+          "laps": 24,
+          "bestLap": "2:02.347",
+          "bestLapMs": 122347,
+          "lastLap": "2:03.060",
+          "referenceTimeMs": 3691862,
+          "gap": "+1:02.463",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 11,
+          "classPosition": 9,
+          "driverClass": "Gold",
+          "raceNumber": 26,
+          "driver": "Andrea Messineo\nGalaxy Racing Team",
+          "allDrivers": [
+            "Andrea Messineo\nGalaxy Racing Team"
+          ],
+          "car": "BMW M4 GT3 (GT3)",
+          "teamName": null,
+          "laps": 13,
+          "bestLap": "2:03.162",
+          "bestLapMs": 123162,
+          "lastLap": "2:04.292",
+          "referenceTimeMs": 1786961,
+          "gap": "-",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 12,
+          "classPosition": 10,
+          "driverClass": "Gold",
+          "raceNumber": 57,
+          "driver": "Lorenzo Mannavola\nGalaxy Racing Team",
+          "allDrivers": [
+            "Lorenzo Mannavola\nGalaxy Racing Team"
+          ],
+          "car": "BMW M4 GT3 (GT3)",
+          "teamName": null,
+          "laps": 7,
+          "bestLap": "2:03.152",
+          "bestLapMs": 123152,
+          "lastLap": "2:09.822",
+          "referenceTimeMs": 919106,
+          "gap": "-",
+          "hasMandatoryPitstopIssue": true
+        }
+      ]
     }
   ],
   "processedFiles": [
@@ -49158,8 +49896,15 @@
     "261203_211103_FP.json",
     "261202_214411_R.json",
     "261202_221513_Q.json",
-    "261202_232450_R.json"
+    "261202_232450_R.json",
+    "261203_214621_FP2.json",
+    "261203_230943_FP.json",
+    "261203_234713_FP.json",
+    "261204_005041_FP.json",
+    "261203_213518_R.json",
+    "261203_215715_Q.json",
+    "261203_230536_R2.json"
   ],
-  "lastSync": "2026-12-03T20:14:35.887Z",
+  "lastSync": "2026-12-04T10:16:11.143Z",
   "repulledFrom": "261000"
 }
