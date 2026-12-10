@@ -268,7 +268,67 @@
 
   footer{max-width:960px;margin:2rem auto 0;padding:0 1.5rem;color:var(--text-dim);font-size:.75rem;}
 
+  /* Results | Leaderboards switch (LMU only) */
+  .mode-tabs{display:flex;gap:1.6rem;margin:-.2rem 0 1.2rem;border-bottom:1px solid var(--line);}
+  .mode-tabs:empty{display:none;}
+  .mode-tab{
+    background:none;
+    border:none;
+    border-bottom:2px solid transparent;
+    margin-bottom:-1px;
+    color:var(--text-dim);
+    font-family:'Oswald',sans-serif;
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    font-size:.9rem;
+    font-weight:600;
+    padding:.2rem 0 .6rem;
+    cursor:pointer;
+  }
+  .mode-tab[aria-selected="true"]{color:#fff;border-bottom-color:var(--amber);}
+
+  /* Leaderboards */
+  .lb-filters{padding:.9rem 1.2rem .3rem;}
+  .lb-row{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;margin-bottom:.6rem;}
+  .lb-label{
+    font-family:'Oswald',sans-serif;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    font-size:.68rem;
+    font-weight:600;
+    color:var(--text-dim);
+    width:4.4rem;
+    flex:none;
+  }
+  .lb-pill{
+    background:transparent;
+    border:1px solid var(--line);
+    color:var(--text-dim);
+    font-family:'Oswald',sans-serif;
+    text-transform:uppercase;
+    letter-spacing:.06em;
+    font-size:.72rem;
+    font-weight:600;
+    padding:.35rem .9rem;
+    border-radius:14px;
+    cursor:pointer;
+  }
+  .lb-pill[aria-selected="true"]{background:var(--amber);border-color:var(--amber);color:#111;}
+  .lb-pill.cls[aria-selected="true"]{background:var(--purple);border-color:var(--purple);color:#fff;}
+  table.lb{min-width:720px;}
+  table.lb th, table.lb td{padding-left:.55rem;padding-right:.55rem;}
+  table.lb td{font-size:.82rem;}
+  .lb-sub{display:block;color:var(--text-dim);font-size:.72rem;margin-top:.1rem;}
+  .lb-note{
+    padding:.8rem 1.2rem 1rem;
+    border-top:1px solid var(--line);
+    color:var(--text-dim);
+    font-size:.72rem;
+    line-height:1.55;
+  }
+
   @media (max-width: 640px) {
+    .lb-label{width:100%;}
     header.hero{padding:1.6rem 1rem 1.2rem;}
     main{padding:1.2rem 1rem 0;}
     .team-logo{height:80px;}
@@ -308,6 +368,7 @@
 
 <main>
   <nav class="game-tabs" id="game-tabs"></nav>
+  <nav class="mode-tabs" id="mode-tabs"></nav>
   <nav class="category-tabs" id="category-tabs"></nav>
   <nav class="division-tabs" id="division-tabs"></nav>
   <nav class="session-tabs" id="session-tabs"></nav>
@@ -331,6 +392,13 @@ const DIVISION_ORDER = ['LMP3', 'Mixed Class'];
 const divisionRank = d => { const i = DIVISION_ORDER.indexOf(d); return i === -1 ? 99 : i; };
 let ACTIVE_CLASS = 'Overall';
 let ACTIVE_VIEW = 'results';
+
+// LMU leaderboards (fastest laps / race pace across every uploaded session)
+let MODE = 'results';          // 'results' | 'boards'
+let LB_SEASON = 'All';
+let LB_TRACK = null;
+let LB_CLASS = null;
+let LB_TYPE = 'laps';          // 'laps' | 'pace'
 
 async function fetchJson(path) {
   try {
@@ -390,6 +458,7 @@ function render() {
   document.querySelectorAll('.game-tab').forEach(btn => {
     btn.addEventListener('click', () => {
       GAME = btn.dataset.game;
+      MODE = 'results';
       ACTIVE_ID = null;
       ACTIVE_CATEGORY = 'All';
       ACTIVE_SEASON = 'All';
@@ -404,6 +473,11 @@ function render() {
 
   const gameSessions = allSessions.filter(s => s.game === GAME);
 
+  // LMU only: Results | Leaderboards.
+  const modeBox = document.getElementById('mode-tabs');
+  modeBox.innerHTML = '';
+  if (GAME !== 'LMU') MODE = 'results';
+
   if (gameSessions.length === 0) {
     document.getElementById('category-tabs').innerHTML = '';
     document.getElementById('division-tabs').innerHTML = '';
@@ -415,6 +489,22 @@ function render() {
         Data source: <code>data/acc-results.json</code> / <code>data/lmu-results.json</code></p>
       </div>`;
     return;
+  }
+
+  if (GAME === 'LMU') {
+    modeBox.innerHTML = [['results', 'Results'], ['boards', 'Leaderboards']].map(([m, label]) => `
+      <button class="mode-tab" data-mode="${m}" aria-selected="${m === MODE}">${label}</button>
+    `).join('');
+    modeBox.querySelectorAll('.mode-tab').forEach(btn => {
+      btn.addEventListener('click', () => { MODE = btn.dataset.mode; render(); });
+    });
+    if (MODE === 'boards') {
+      document.getElementById('category-tabs').innerHTML = '';
+      document.getElementById('division-tabs').innerHTML = '';
+      document.getElementById('session-tabs').innerHTML = '';
+      renderLeaderboards(gameSessions);
+      return;
+    }
   }
 
   // ACC has a PRO/PROAM (Wed/Thu) category split; LMU has a season split
@@ -775,6 +865,213 @@ function renderLmuBoard(session) {
       renderLmuBoard(session);
     });
   });
+}
+
+// ---- LMU leaderboards: fastest laps and race pace, per track and class ----
+const LB_CLASS_ORDER = ['Hypercar', 'LMP2', 'LMP3', 'LMGT3'];
+const lbClassRank = c => { const i = LB_CLASS_ORDER.indexOf(c); return i === -1 ? 99 : i; };
+const LB_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sept', 'Oct', 'Nov', 'Dec'];
+const LB_MIN_PACE_LAPS = 5;        // a pace entry needs at least this many clean laps...
+const LB_MIN_PACE_SHARE = 0.5;     // ...and at least this share of the class's most clean laps in that race
+
+// Laps are only comparable on the same layout, so a "track" is the layout name.
+const lbTrackKey = s => s.trackCourse || s.venue || s.trackName;
+// "Round 1 Interlagos" -> "Interlagos"
+const lbTrackLabel = s => (String(s.trackName || '').replace(/^round\s*\d+\s*[-–:.]?\s*/i, '').trim()) || s.trackName || 'Unknown track';
+const lbRoundOf = s => (String(s.trackName || '').match(/^round\s*\d+/i) || [''])[0].replace(/^round\s*(\d+)/i, 'Round $1');
+const lbDriverKey = r => String(r.driver || '').trim().toLowerCase();
+const lbTime = (iso, fallbackIso) => { const t = Date.parse(iso || fallbackIso || ''); return Number.isFinite(t) ? t : Infinity; };
+
+// UK time, e.g. "8 Sept 2026, 20:25". Built from parts so the month names are the same in every browser.
+function lbUkParts(iso) {
+  const d = new Date(iso);
+  if (isNaN(d)) return null;
+  const parts = Object.fromEntries(new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Europe/London', day: 'numeric', month: 'numeric', year: 'numeric',
+    hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
+  }).formatToParts(d).map(p => [p.type, p.value]));
+  return { date: `${parseInt(parts.day, 10)} ${LB_MONTHS[parseInt(parts.month, 10) - 1]} ${parts.year}`, time: `${parts.hour}:${parts.minute}` };
+}
+const lbDateOnly = iso => (lbUkParts(iso) || {}).date || '–';
+const lbDateTime = (iso, sessionIso) => {
+  const p = lbUkParts(iso);
+  if (p) return `${p.date}, ${p.time}`;
+  return lbDateOnly(sessionIso); // no lap timestamp: fall back to the session's date
+};
+
+function lbSessionLabel(s) {
+  const round = lbRoundOf(s);
+  const where = [s.season, s.division, round].filter(Boolean).join(' · ');
+  return { name: s.sessionName || (s.sessionType === 'R' ? 'Race' : 'Qualifying'), where };
+}
+
+// Each driver's single best lap at this track in this class, from qualifying or any race.
+function lbFastest(sessions, cls) {
+  const best = new Map();
+  for (const s of sessions) {
+    for (const r of (s.standingsByClass || {})[cls] || []) {
+      if (r.status === 'DSQ' || r.bestLapMs == null) continue;
+      const cand = { r, s, ms: r.bestLapMs, when: lbTime(r.bestLapAt, s.startTime) };
+      const key = lbDriverKey(r);
+      const cur = best.get(key);
+      if (!cur || cand.ms < cur.ms || (cand.ms === cur.ms && cand.when < cur.when)) best.set(key, cand);
+    }
+  }
+  return [...best.values()].sort((a, b) => a.ms - b.ms || a.when - b.when);
+}
+
+// Each driver's best race pace at this track in this class (race sessions only).
+function lbPace(sessions, cls) {
+  const best = new Map();
+  for (const s of sessions) {
+    if (s.sessionType !== 'R') continue;
+    const rows = ((s.standingsByClass || {})[cls] || []).filter(r => r.status !== 'DSQ' && r.avgPaceMs != null);
+    if (!rows.length) continue;
+    // a short race can't top the table: enough clean laps, relative to the class's most in this race
+    const most = Math.max(...rows.map(r => r.paceLapsUsed ?? 0));
+    const need = Math.max(LB_MIN_PACE_LAPS, LB_MIN_PACE_SHARE * most);
+    for (const r of rows) {
+      if ((r.paceLapsUsed ?? 0) < need) continue;
+      const cand = { r, s, ms: r.avgPaceMs, when: lbTime(s.startTime) };
+      const key = lbDriverKey(r);
+      const cur = best.get(key);
+      if (!cur || cand.ms < cur.ms || (cand.ms === cur.ms && cand.when < cur.when)) best.set(key, cand);
+    }
+  }
+  return [...best.values()].sort((a, b) => a.ms - b.ms || a.when - b.when);
+}
+
+function lbGap(ms, leaderMs, i) {
+  if (i === 0) return '-';
+  const d = ms - leaderMs;
+  return d === 0 ? '+0.000' : formatGap(d);
+}
+
+function lbFastestTable(entries) {
+  const leader = entries[0]?.ms;
+  const body = entries.map((e, i) => {
+    const lab = lbSessionLabel(e.s);
+    return `
+      <tr>
+        <td class="pos">${i + 1}</td>
+        <td class="driver">${esc(e.r.driver)}</td>
+        <td class="num">${esc(e.r.car || '–')}</td>
+        <td class="time nw ${i === 0 ? 'best' : ''}">${fmtLap(e.ms)}</td>
+        <td class="num nw">${lbGap(e.ms, leader, i)}</td>
+        <td class="num">${esc(lab.name)}<span class="lb-sub">${esc(lab.where)}</span></td>
+        <td class="num nw">${esc(lbDateTime(e.r.bestLapAt, e.s.startTime))}</td>
+        <td class="num nw">${esc(e.s.gameVersion || '–')}</td>
+      </tr>`;
+  }).join('');
+  return {
+    head: '<th>Pos</th><th>Driver</th><th>Car</th><th>Lap time</th><th>Gap</th><th>Set in</th><th>Date &amp; time set</th><th>LMU version</th>',
+    body,
+  };
+}
+
+function lbPaceTable(entries) {
+  const leader = entries[0]?.ms;
+  const body = entries.map((e, i) => {
+    const lab = lbSessionLabel(e.s);
+    return `
+      <tr>
+        <td class="pos">${i + 1}</td>
+        <td class="driver">${esc(e.r.driver)}</td>
+        <td class="num">${esc(e.r.car || '–')}</td>
+        <td class="time nw ${i === 0 ? 'best' : ''}">${fmtLap(e.ms)}</td>
+        <td class="num nw">${lbGap(e.ms, leader, i)}</td>
+        <td class="num nw">${e.r.consistencyMs != null ? '±' + (e.r.consistencyMs / 1000).toFixed(2) + 's' : '–'}</td>
+        <td class="num">${e.r.paceLapsUsed ?? '–'}</td>
+        <td class="num">${esc(lab.name)}<span class="lb-sub">${esc(lab.where)}</span></td>
+        <td class="num nw">${esc(lbDateOnly(e.s.startTime))}</td>
+        <td class="num nw">${esc(e.s.gameVersion || '–')}</td>
+      </tr>`;
+  }).join('');
+  return {
+    head: '<th>Pos</th><th>Driver</th><th>Car</th><th>Avg pace</th><th>Gap</th><th>Consistency</th><th>Laps</th><th>Race</th><th>Race date</th><th>LMU version</th>',
+    body,
+  };
+}
+
+function renderLeaderboards(gameSessions) {
+  const board = document.getElementById('board');
+  const xml = gameSessions.filter(s => s.source === 'xml');
+  if (!xml.length) {
+    board.innerHTML = `<div class="empty"><h2>No leaderboard data yet</h2>
+      <p>Leaderboards are built from uploaded game result files, which hold every lap.<br>
+      Upload some under <code>lmu-imports/</code> and they will appear here.</p></div>`;
+    return;
+  }
+
+  // Season
+  const seasonOrder = new Map();
+  xml.forEach(s => seasonOrder.set(s.season || 'Other', s.seasonOrder ?? 0));
+  const seasons = ['All', ...[...seasonOrder.entries()].sort((a, b) => a[1] - b[1]).map(([label]) => label)];
+  if (!seasons.includes(LB_SEASON)) LB_SEASON = 'All';
+  const inSeason = LB_SEASON === 'All' ? xml : xml.filter(s => (s.season || 'Other') === LB_SEASON);
+
+  // Track: alphabetical, defaulting to the one raced most recently
+  const tracks = new Map(); // key -> { label, latest }
+  for (const s of inSeason) {
+    const t = lbTime(s.startTime);
+    const k = lbTrackKey(s);
+    const cur = tracks.get(k);
+    if (!cur || (Number.isFinite(t) && (t > cur.latest || !Number.isFinite(cur.latest)))) tracks.set(k, { label: lbTrackLabel(s), latest: t });
+  }
+  const trackList = [...tracks.entries()].sort((a, b) => a[1].label.localeCompare(b[1].label));
+  if (!tracks.has(LB_TRACK)) {
+    const newest = [...tracks.entries()].reduce((m, e) => (m == null || (Number.isFinite(e[1].latest) ? e[1].latest : -Infinity) > (Number.isFinite(m[1].latest) ? m[1].latest : -Infinity) ? e : m), null);
+    LB_TRACK = newest ? newest[0] : null;
+  }
+  const trackSessions = inSeason.filter(s => lbTrackKey(s) === LB_TRACK);
+
+  // Class
+  const classes = [...new Set(trackSessions.flatMap(s => Object.keys(s.standingsByClass || {})))]
+    .sort((a, b) => lbClassRank(a) - lbClassRank(b) || a.localeCompare(b));
+  if (!classes.includes(LB_CLASS)) LB_CLASS = classes[0] || null;
+
+  const entries = LB_CLASS == null ? [] : (LB_TYPE === 'pace' ? lbPace(trackSessions, LB_CLASS) : lbFastest(trackSessions, LB_CLASS));
+  const table = LB_TYPE === 'pace' ? lbPaceTable(entries) : lbFastestTable(entries);
+  const trackLabel = tracks.get(LB_TRACK)?.label || '';
+
+  const pills = (items, attr, active, extra = '') => items.map(([value, label]) =>
+    `<button class="lb-pill ${extra}" data-${attr}="${esc(value)}" aria-selected="${value === active}">${esc(label)}</button>`).join('');
+
+  board.innerHTML = `
+    <div class="board-head">
+      <h2>Leaderboards — ${esc(trackLabel)}</h2>
+      <span class="meta">${esc(LB_CLASS || '')}${entries.length ? ' · ' + entries.length + ' driver' + (entries.length === 1 ? '' : 's') : ''}</span>
+    </div>
+    <div class="lb-filters">
+      <div class="lb-row"><span class="lb-label">Season</span>${pills(seasons.map(x => [x, x]), 'season', LB_SEASON)}</div>
+      <div class="lb-row"><span class="lb-label">Track</span>${pills(trackList.map(([k, v]) => [k, v.label]), 'track', LB_TRACK)}</div>
+      <div class="lb-row"><span class="lb-label">Class</span>${pills(classes.map(c => [c, c]), 'class', LB_CLASS, 'cls')}</div>
+    </div>
+    <div class="view-tabs">
+      <button class="view-tab" data-type="laps" aria-selected="${LB_TYPE === 'laps'}">Fastest laps</button>
+      <button class="view-tab" data-type="pace" aria-selected="${LB_TYPE === 'pace'}">Race pace</button>
+    </div>
+    ${entries.length ? `
+    <div class="table-scroll">
+      <table class="lb">
+        <thead><tr>${table.head}</tr></thead>
+        <tbody>${table.body}</tbody>
+      </table>
+    </div>` : `<div class="empty"><h2>Nothing to show yet</h2><p>${LB_TYPE === 'pace' ? 'No driver has enough clean race laps here yet.' : 'No timed laps for this class at this track.'}</p></div>`}
+    <div class="lb-note">
+      Times are UK time.
+      ${LB_TYPE === 'pace'
+        ? `Race pace is each driver's best race at this track: the average of their clean laps (no lap 1, pit laps, the lap after a pit stop, or laps slower than 107% of their own median). A race only counts with at least ${LB_MIN_PACE_LAPS} clean laps and half the class's most clean laps, so a short race can't top the table. Disqualified drivers are left out.`
+        : `Each driver's single best lap at this track, from qualifying or any race. Disqualified drivers are left out; if two laps tie exactly, the one set first stays ahead.`}
+      Only sessions loaded from the game's result files are included.
+    </div>
+  `;
+
+  const on = (sel, fn) => board.querySelectorAll(sel).forEach(btn => btn.addEventListener('click', () => fn(btn)));
+  on('[data-season]', b => { LB_SEASON = b.dataset.season; renderLeaderboards(gameSessions); });
+  on('[data-track]', b => { LB_TRACK = b.dataset.track; renderLeaderboards(gameSessions); });
+  on('[data-class]', b => { LB_CLASS = b.dataset.class; renderLeaderboards(gameSessions); });
+  on('[data-type]', b => { LB_TYPE = b.dataset.type; renderLeaderboards(gameSessions); });
 }
 
 function formatGap(ms) {

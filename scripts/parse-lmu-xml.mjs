@@ -82,6 +82,7 @@ export function parseLaps(driverBlock) {
       s1: secToMs(a.s1),
       s2: secToMs(a.s2),
       s3: secToMs(a.s3),
+      etMs: secToMs(a.et), // session clock when the lap was completed (ms); null when unknown
       pit: a.pit != null && a.pit !== "0",
       topSpeed: toNum(a.topspeed),
       tyre: a.rcompound ? a.rcompound.split(",").pop().trim() : null,
@@ -136,12 +137,21 @@ function statusOf(finishStatus, lapCount) {
   return fs.startsWith("finished") ? "FINISHED" : "DNF";
 }
 
+// When a lap was completed: the session's own start time plus the lap's elapsed
+// time (`et`). Must be the <DateTime> inside the <Race>/<Qualify> block, not the
+// one in the file header (that is when the server started, much earlier).
+function lapSetAt(laps, lapMs, startEpoch) {
+  if (lapMs == null || startEpoch == null) return null;
+  const lap = laps.find((l) => !l.deleted && l.ms === lapMs && l.etMs != null);
+  return lap ? new Date(startEpoch * 1000 + lap.etMs).toISOString() : null;
+}
+
 // ---- Stewards' penalties (see parse-penalties.mjs) --------------------------
 // These are applied to the raw data here, so the game's XML is never edited.
 
 const placesText = (n) => `${n} place${n === 1 ? "" : "s"}`;
 
-function applyPenaltiesToRows(rows, penalties, sessionKey, isRace, sessionName) {
+function applyPenaltiesToRows(rows, penalties, sessionKey, isRace, sessionName, epoch) {
   for (const p of penalties) {
     if (p.session !== sessionKey) continue;
     const matches = rows.filter(
@@ -185,6 +195,7 @@ function applyPenaltiesToRows(rows, penalties, sessionKey, isRace, sessionName) 
       r.bestLapMs = best;
       r.referenceTimeMs = best;
       r.bestLap = msToLap(best);
+      r.bestLapAt = lapSetAt(left, best, epoch); // moves to their next-best lap
       Object.assign(r, sectorBests(left));
       r.penalties.push({ kind: "deleteLap", reason });
     }
@@ -272,6 +283,7 @@ export function parseLmuXml(xml, meta = {}, penalties = []) {
       laps: lapCount,
       bestLap: msToLap(bestLapMs),
       bestLapMs,
+      bestLapAt: lapSetAt(laps, bestLapMs, epoch), // ISO time the best lap was set
       referenceTimeMs: bestLapMs,
       totalTimeDisplay: isRace && status === "FINISHED" && finishMs != null ? msToTotal(finishMs) : null,
       gapDisplay: null, // filled in below, per class
@@ -300,7 +312,7 @@ export function parseLmuXml(xml, meta = {}, penalties = []) {
   }
   if (!rows.length) return null;
 
-  if (penalties.length) applyPenaltiesToRows(rows, penalties, sessionKey, isRace, nameFromFile);
+  if (penalties.length) applyPenaltiesToRows(rows, penalties, sessionKey, isRace, nameFromFile, epoch);
 
   // Group by class (Hypercar first = the class of the best overall finisher),
   // each class in its own finishing order.
@@ -376,6 +388,8 @@ export function parseLmuXml(xml, meta = {}, penalties = []) {
     serverName: meta.season ?? null,
     eventName: tag(xml, "TrackEvent"),
     venue,
+    trackCourse: tag(xml, "TrackCourse") || venue, // the layout; laps are only comparable on the same one
+    gameVersion: tag(xml, "GameVersion"),
     startTime: startDate ? startDate.toISOString() : null,
     sessionDate: startDate
       ? new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", timeZone: "Europe/London" }).format(startDate)
