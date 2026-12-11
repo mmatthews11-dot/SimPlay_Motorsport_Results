@@ -387,6 +387,59 @@ let ACTIVE_CATEGORY = 'All';
 let ACTIVE_SEASON = 'All';
 let ACTIVE_DIVISION = null;
 
+// ACC seasons. List the NEWEST season first. A session belongs to the first season
+// whose start date for its category (PROAM = Wednesday, PRO = Thursday) is on or
+// before the session date (YYMMDD, from the file name). The last entry has no start
+// dates, so it catches everything earlier. "rounds: true" numbers the race nights.
+// Sessions that are not PRO or PROAM (the "Other" ones) never belong to a season.
+// For a new season, add a line at the top of this list.
+const ACC_SEASONS = [
+  { name: 'Season 12', starts: { PROAM: '261007', PRO: '261008' }, rounds: true },
+  { name: 'Season 11', rounds: false },
+];
+const ACC_CATEGORY_ORDER = ['PRO', 'PROAM', 'Other'];
+const accCategoryRank = c => { const i = ACC_CATEGORY_ORDER.indexOf(c); return i === -1 ? 99 : i; };
+
+function accSeasonOf(s) {
+  const cat = s.category || 'Other';
+  if (cat !== 'PRO' && cat !== 'PROAM') return 'Other';
+  const date = String(s.id || '').slice(0, 6);
+  for (const season of ACC_SEASONS) {
+    const start = season.starts && season.starts[cat];
+    if (!season.starts || (start && date >= start)) return season.name;
+  }
+  return 'Other';
+}
+
+// Tag every ACC session with its season, and number the rounds (one round per race
+// night, counted separately for PRO and PROAM) in the seasons that have rounds: true.
+function tagAccSessions(list) {
+  list.forEach(s => { s.accSeason = accSeasonOf(s); s.accRound = null; });
+  for (const season of ACC_SEASONS.filter(x => x.rounds)) {
+    for (const cat of ['PRO', 'PROAM']) {
+      const inSeason = list.filter(s => s.accSeason === season.name && s.category === cat);
+      const dates = [...new Set(inSeason.map(s => String(s.id).slice(0, 6)))].sort();
+      inSeason.forEach(s => { s.accRound = dates.indexOf(String(s.id).slice(0, 6)) + 1; });
+    }
+  }
+  // On a date with more than one race, call them Race 1, Race 2 ... in the order they ran.
+  list.forEach(s => { s.displayName = s.sessionName; });
+  const nights = new Map();
+  list.filter(s => String(s.sessionType || '').startsWith('R')).forEach(s => {
+    const key = String(s.id).slice(0, 6) + '|' + (s.category || 'Other');
+    if (!nights.has(key)) nights.set(key, []);
+    nights.get(key).push(s);
+  });
+  nights.forEach(races => {
+    if (races.length > 1) {
+      races.sort((a, b) => String(a.id).localeCompare(String(b.id)));
+      races.forEach((s, i) => { s.displayName = 'Race ' + (i + 1); });
+    }
+  });
+  // Newest first (file names start with the date and time, so this is a text sort).
+  return list.sort((a, b) => String(b.id).localeCompare(String(a.id)));
+}
+
 // Order of the division buttons (first = leftmost). Anything not listed goes after these.
 const DIVISION_ORDER = ['LMP3', 'Mixed Class'];
 const divisionRank = d => { const i = DIVISION_ORDER.indexOf(d); return i === -1 ? 99 : i; };
@@ -436,7 +489,7 @@ async function load() {
   const lastLmu = [lmuData?.lastSync, importData?.lastSync].filter(Boolean).sort().pop() ?? null;
 
   DATA = {
-    sessions: [...((accData && accData.sessions) || []), ...lmuSessions],
+    sessions: [...tagAccSessions((accData && accData.sessions) || []), ...lmuSessions],
     accLastSync: accData?.lastSync ?? null,
     lmuLastSync: lastLmu,
   };
@@ -511,13 +564,16 @@ function render() {
   // (multiple championships tracked over time). Both reuse the same
   // #category-tabs element/styling since visually they're the same idea.
   if (GAME === 'ACC') {
-    const categories = ['All', ...new Set(gameSessions.map(s => s.category || 'Other'))];
-    document.getElementById('category-tabs').innerHTML = categories.map(cat => `
-      <button class="category-tab" data-cat="${cat}" aria-selected="${cat === ACTIVE_CATEGORY}">${cat}</button>
+    const names = ACC_SEASONS.map(x => x.name).filter(n => gameSessions.some(s => s.accSeason === n));
+    const seasons = ['All', ...names, ...(gameSessions.some(s => s.accSeason === 'Other') ? ['Other'] : [])];
+    if (!seasons.includes(ACTIVE_SEASON)) ACTIVE_SEASON = 'All';
+    document.getElementById('category-tabs').innerHTML = seasons.map(season => `
+      <button class="category-tab" data-season="${season}" aria-selected="${season === ACTIVE_SEASON}">${season}</button>
     `).join('');
     document.querySelectorAll('.category-tab').forEach(btn => {
       btn.addEventListener('click', () => {
-        ACTIVE_CATEGORY = btn.dataset.cat;
+        ACTIVE_SEASON = btn.dataset.season;
+        ACTIVE_CATEGORY = 'All';
         ACTIVE_ID = null;
         ACTIVE_CLASS = 'Overall';
         render();
@@ -526,7 +582,7 @@ function render() {
   } else {
     const seasonOrder = new Map();
     gameSessions.forEach(s => seasonOrder.set(s.season || 'Other', s.seasonOrder ?? 0));
-    const seasons = ['All', ...[...seasonOrder.entries()].sort((a, b) => a[1] - b[1]).map(([label]) => label)];
+    const seasons = ['All', ...[...seasonOrder.entries()].sort((a, b) => b[1] - a[1]).map(([label]) => label)];
     document.getElementById('category-tabs').innerHTML = seasons.map(season => `
       <button class="category-tab" data-season="${season}" aria-selected="${season === ACTIVE_SEASON}">${season}</button>
     `).join('');
@@ -542,7 +598,7 @@ function render() {
   }
 
   let sessions = GAME === 'ACC'
-    ? (ACTIVE_CATEGORY !== 'All' ? gameSessions.filter(s => (s.category || 'Other') === ACTIVE_CATEGORY) : gameSessions)
+    ? (ACTIVE_SEASON !== 'All' ? gameSessions.filter(s => s.accSeason === ACTIVE_SEASON) : gameSessions)
     : (ACTIVE_SEASON !== 'All' ? gameSessions.filter(s => (s.season || 'Other') === ACTIVE_SEASON) : gameSessions);
 
   // Some LMU seasons run more than one night (e.g. an LMP3 night and a Mixed Class
@@ -551,6 +607,26 @@ function render() {
   const divisionBox = document.getElementById('division-tabs');
   divisionBox.innerHTML = '';
   let showDivisionInTabs = false;
+  if (GAME === 'ACC') {
+    const cats = [...new Set(sessions.map(s => s.category || 'Other'))].sort((a, b) => accCategoryRank(a) - accCategoryRank(b));
+    if (cats.length > 1) {
+      if (ACTIVE_CATEGORY !== 'All' && !cats.includes(ACTIVE_CATEGORY)) ACTIVE_CATEGORY = 'All';
+      divisionBox.innerHTML = ['All', ...cats].map(c => `
+        <button class="division-tab" data-cat="${c}" aria-selected="${c === ACTIVE_CATEGORY}">${c}</button>
+      `).join('');
+      divisionBox.querySelectorAll('.division-tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          ACTIVE_CATEGORY = btn.dataset.cat;
+          ACTIVE_ID = null;
+          ACTIVE_CLASS = 'Overall';
+          render();
+        });
+      });
+      if (ACTIVE_CATEGORY !== 'All') sessions = sessions.filter(s => (s.category || 'Other') === ACTIVE_CATEGORY);
+    } else {
+      ACTIVE_CATEGORY = 'All';
+    }
+  }
   if (GAME === 'LMU' && sessions.some(x => x.division)) {
     if (ACTIVE_SEASON === 'All') {
       showDivisionInTabs = true;
@@ -575,7 +651,7 @@ function render() {
 
   if (sessions.length === 0) {
     document.getElementById('session-tabs').innerHTML = '';
-    const activeLabel = GAME === 'ACC' ? ACTIVE_CATEGORY : ACTIVE_SEASON;
+    const activeLabel = GAME === 'ACC' ? (ACTIVE_CATEGORY !== 'All' ? ACTIVE_CATEGORY : ACTIVE_SEASON) : ACTIVE_SEASON;
     document.getElementById('board').innerHTML = `<div class="empty"><h2>No ${activeLabel} sessions yet</h2></div>`;
     return;
   }
@@ -586,7 +662,7 @@ function render() {
 
   document.getElementById('session-tabs').innerHTML = sessions.map(s => `
     <button class="session-tab" data-id="${s.id}" aria-selected="${s.id === ACTIVE_ID}">
-      <span class="tab-main">${s.sessionName}<span class="track">${s.trackName}${showDivisionInTabs && s.division ? ' · ' + esc(s.division) : ''}</span></span>
+      <span class="tab-main">${s.displayName || s.sessionName}<span class="track">${s.accRound ? (ACTIVE_CATEGORY === 'All' ? s.category + ' ' : '') + 'Round ' + s.accRound + ' · ' : ''}${s.trackName}${showDivisionInTabs && s.division ? ' · ' + esc(s.division) : ''}</span></span>
       <span class="date">${s.sessionDate || ''}</span>
     </button>
   `).join('');
@@ -659,8 +735,8 @@ function renderAccBoard(session) {
 
   document.getElementById('board').innerHTML = `
     <div class="board-head">
-      <h2>${session.sessionName} — ${session.trackName}</h2>
-      <span class="meta">${session.isWetSession ? 'Wet' : 'Dry'} · ${session.penaltyCount} penalt${session.penaltyCount === 1 ? 'y' : 'ies'}</span>
+      <h2>${session.displayName || session.sessionName} — ${session.trackName}</h2>
+      <span class="meta">${session.accRound ? 'Round ' + session.accRound + ' · ' : ''}${session.isWetSession ? 'Wet' : 'Dry'} · ${session.penaltyCount} penalt${session.penaltyCount === 1 ? 'y' : 'ies'}</span>
     </div>
     <div class="class-tabs">
       ${classes.map(cls => `<button class="class-tab" data-class="${cls}" aria-selected="${cls === ACTIVE_CLASS}">${cls}</button>`).join('')}
@@ -1006,7 +1082,7 @@ function renderLeaderboards(gameSessions) {
   // Season
   const seasonOrder = new Map();
   xml.forEach(s => seasonOrder.set(s.season || 'Other', s.seasonOrder ?? 0));
-  const seasons = ['All', ...[...seasonOrder.entries()].sort((a, b) => a[1] - b[1]).map(([label]) => label)];
+  const seasons = ['All', ...[...seasonOrder.entries()].sort((a, b) => b[1] - a[1]).map(([label]) => label)];
   if (!seasons.includes(LB_SEASON)) LB_SEASON = 'All';
   const inSeason = LB_SEASON === 'All' ? xml : xml.filter(s => (s.season || 'Other') === LB_SEASON);
 
