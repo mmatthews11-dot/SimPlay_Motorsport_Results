@@ -389,13 +389,15 @@ let ACTIVE_DIVISION = null;
 
 // ACC seasons. List the NEWEST season first. A session belongs to the first season
 // whose start date for its category (PROAM = Wednesday, PRO = Thursday) is on or
-// before the session date (YYMMDD, from the file name). The last entry has no start
-// dates, so it catches everything earlier. "rounds: true" numbers the race nights.
-// Sessions that are not PRO or PROAM (the "Other" ones) never belong to a season.
+// before the session date (YYMMDD, from the file name), and which is before its
+// "ends" date if it has one. A category with no start date is not part of that season
+// (Season 13 is Wednesday only). "rounds: true" numbers the race nights.
+// Anything that fits no season, and anything that is not PRO or PROAM, is "Other".
 // For a new season, add a line at the top of this list.
 const ACC_SEASONS = [
-  { name: 'Season 12', starts: { PROAM: '261007', PRO: '261008' }, rounds: true },
-  { name: 'Season 11', rounds: false },
+  { name: 'Season 13', starts: { PROAM: '270203' }, rounds: true },
+  { name: 'Season 12', starts: { PROAM: '261007', PRO: '261008' }, ends: '261212', rounds: true },
+  { name: 'Season 11', ends: '261007', rounds: false },
 ];
 const ACC_CATEGORY_ORDER = ['PRO', 'PROAM', 'Other'];
 const accCategoryRank = c => { const i = ACC_CATEGORY_ORDER.indexOf(c); return i === -1 ? 99 : i; };
@@ -406,7 +408,9 @@ function accSeasonOf(s) {
   const date = String(s.id || '').slice(0, 6);
   for (const season of ACC_SEASONS) {
     const start = season.starts && season.starts[cat];
-    if (!season.starts || (start && date >= start)) return season.name;
+    const started = !season.starts || (start && date >= start);
+    const notEnded = !season.ends || date < season.ends;
+    if (started && notEnded) return season.name;
   }
   return 'Other';
 }
