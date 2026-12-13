@@ -572,8 +572,12 @@ const LB_MIN_PACE_SHARE = 0.5;     // ...and at least this share of the class's 
 
 // Laps are only comparable on the same layout, so a "track" is the layout name.
 const lbTrackKey = s => s.trackCourse || s.venue || s.trackName;
-// "Round 1 Interlagos" -> "Interlagos"
-const lbTrackLabel = s => (String(s.trackName || '').replace(/^round\s*\d+\s*[-–:.]?\s*/i, '').trim()) || s.trackName || 'Unknown track';
+// The label is the layout name written in the game's own file (e.g. "Fuji Speedway Classic"), so it is
+// the same for every track and two layouts of one venue can never look alike. If a file has no layout
+// name, fall back to the round's folder name without its "Round 1" prefix.
+const lbTrackLabel = s => String(s.trackCourse || s.venue || '').trim()
+  || (String(s.trackName || '').replace(/^round\s*\d+\s*[-–:.]?\s*/i, '').trim())
+  || s.trackName || 'Unknown track';
 const lbRoundOf = s => (String(s.trackName || '').match(/^round\s*\d+/i) || [''])[0].replace(/^round\s*(\d+)/i, 'Round $1');
 const lbDriverKey = r => String(r.driver || '').trim().toLowerCase();
 const lbTime = (iso, fallbackIso) => { const t = Date.parse(iso || fallbackIso || ''); return Number.isFinite(t) ? t : Infinity; };

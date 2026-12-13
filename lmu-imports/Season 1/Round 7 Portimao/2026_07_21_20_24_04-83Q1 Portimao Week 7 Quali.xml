@@ -1,0 +1,1631 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE rF [
+<!ENTITY rFEnt "rFactor Entity">
+]>
+<rFactorXML version="1.0">
+<RaceResults>
+<Setting>Multiplayer</Setting>
+<ServerName></ServerName>
+<ClientFuelVisible>2</ClientFuelVisible>
+<PlayerFile>Settings</PlayerFile>
+<DateTime>1784657486</DateTime>
+<TimeString>2026/07/21 19:11:26</TimeString>
+<TrackVenue>Algarve International Circuit</TrackVenue>
+<TrackCourse>Algarve International Circuit</TrackCourse>
+<TrackEvent>6 Hours of Portimao</TrackEvent>
+<TrackData>C:\Program Files (x86)\Steam\steamapps\common\Le Mans Ultimate\Installed\Locations\PortimaoWEC_2023\1.23\layoutPortimao.mas</TrackData>
+<TrackLength>4635.3</TrackLength>
+<GameVersion>1.3000</GameVersion>
+<Dedicated>0</Dedicated>
+<ConnectionType upload="1000" download="8000">ADSL2+ 16M</ConnectionType>
+<RaceLaps>0</RaceLaps>
+<RaceTime>100</RaceTime>
+<MechFailRate>0</MechFailRate>
+<DamageMult>100</DamageMult>
+<FuelMult>1</FuelMult>
+<TireMult>1</TireMult>
+<VehiclesAllowed>Porsche_911_GT3_R_LMGT3,</VehiclesAllowed>
+<ParcFerme>3</ParcFerme>
+<FixedSetups>0</FixedSetups>
+<FreeSettings>0</FreeSettings>
+<FixedUpgrades>0</FixedUpgrades>
+<TireWarmers>0</TireWarmers>
+<Qualify>
+<DateTime>1784661120</DateTime>
+<TimeString>2026/07/21 20:12:00</TimeString>
+<Laps>2147483647</Laps>
+<Minutes>10</Minutes>
+<Stream>
+<Incident et="24.0">Paulo Vieira#6425(17) reported contact (1069.34) with Immovable</Incident>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="43.0">No Further Action</TrackLimits>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="43.0">No Further Action</TrackLimits>
+<Score et="43.4">Matt Townsend(2) lap=0 point=1 t=-1.000 et=43.354</Score>
+<Score et="43.4">Matt Townsend(2) lap=0 point=2 t=-1.000 et=43.354</Score>
+<Score et="43.4">Matt Townsend(2) lap=1 point=0 t=-1.000 et=43.354</Score>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="45.8">No Further Action</TrackLimits>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="45.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Glenn Langley II" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="46.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Glenn Langley II" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="46.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Bradley Duncan" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="52.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Bradley Duncan" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="52.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Dan Davis#8264" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="53.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Dan Davis#8264" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="53.1">No Further Action</TrackLimits>
+<Score et="56.1">wesley klompstra(24) lap=0 point=1 t=-1.000 et=56.080</Score>
+<Score et="56.6">Andrew Phipps(4) lap=0 point=1 t=-1.000 et=56.560</Score>
+<Score et="57.4">Callum Clark(26) lap=0 point=1 t=-1.000 et=57.380</Score>
+<Score et="57.5">Dan Davis#8264(0) lap=0 point=1 t=-1.000 et=57.520</Score>
+<Score et="59.4">Benjamin Rook(22) lap=0 point=1 t=-1.000 et=59.300</Score>
+<Score et="60.0">Bradley Duncan(10) lap=0 point=1 t=-1.000 et=59.840</Score>
+<Score et="60.0">Sebastian Vorhauer(29) lap=0 point=1 t=-1.000 et=59.900</Score>
+<Score et="60.2">Glenn Langley II(8) lap=0 point=1 t=-1.000 et=60.020</Score>
+<Score et="61.9">Matt McMillan(23) lap=0 point=1 t=-1.000 et=61.820</Score>
+<Score et="62.1">Ilkay Erkilincoglu(28) lap=0 point=1 t=-1.000 et=62.080</Score>
+<Score et="63.0">Nauris Plavins(1) lap=0 point=1 t=-1.000 et=63.000</Score>
+<TrackLimits Driver="FURY CBK#8875" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="64.9">No Further Action</TrackLimits>
+<TrackLimits Driver="FURY CBK#8875" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="64.9">No Further Action</TrackLimits>
+<Score et="67.8">Kieran O&apos;Reilly(15) lap=0 point=1 t=-1.000 et=67.760</Score>
+<Score et="68.2">Daniel Zlatnik(27) lap=0 point=1 t=-1.000 et=68.100</Score>
+<Score et="69.3">Peter Love(5) lap=0 point=1 t=-1.000 et=69.140</Score>
+<Score et="73.6">Gareth Anderson(11) lap=0 point=1 t=-1.000 et=73.600</Score>
+<Score et="73.7">Paulo Vieira#6425(17) lap=0 point=1 t=-1.000 et=73.520</Score>
+<Score et="75.0">Vince Schaefers(6) lap=0 point=1 t=-1.000 et=74.900</Score>
+<TrackLimits Driver="Glenn Langley II" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="76.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Glenn Langley II" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="76.1">No Further Action</TrackLimits>
+<Score et="82.8">Jochen Cambre(14) lap=0 point=1 t=-1.000 et=82.720</Score>
+<Score et="83.4">John Wainwright(7) lap=0 point=1 t=-1.000 et=83.320</Score>
+<Score et="84.8">Mihai Daniel Ciubotariu(21) lap=0 point=1 t=-1.000 et=84.780</Score>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="87.6">No Further Action</TrackLimits>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="87.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Paulo Vieira#6425" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="89.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Paulo Vieira#6425" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="89.6">No Further Action</TrackLimits>
+<Score et="89.8">Jon Ford(20) lap=0 point=1 t=-1.000 et=89.680</Score>
+<Score et="92.4">Andrew Phipps(4) lap=0 point=2 t=-1.000 et=92.320</Score>
+<Score et="95.1">wesley klompstra(24) lap=0 point=2 t=-1.000 et=94.980</Score>
+<Score et="95.3">Phil Hornsby(19) lap=0 point=1 t=-1.000 et=94.740</Score>
+<Score et="95.3">Phil Hornsby(19) lap=0 point=2 t=-1.000 et=94.740</Score>
+<Score et="95.3">Phil Hornsby(19) lap=1 point=0 t=-1.000 et=94.740</Score>
+<TrackLimits Driver="Callum Clark" ID="26" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="95.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Callum Clark" ID="26" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="95.6">No Further Action</TrackLimits>
+<Score et="95.7">Dan Davis#8264(0) lap=0 point=2 t=-1.000 et=95.600</Score>
+<TrackLimits Driver="FURY CBK#8875" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="96.8">No Further Action</TrackLimits>
+<TrackLimits Driver="FURY CBK#8875" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="96.8">No Further Action</TrackLimits>
+<Score et="98.7">Ryan Fox#2045(25) lap=0 point=1 t=-1.000 et=98.640</Score>
+<Score et="100.0">Benjamin Rook(22) lap=0 point=2 t=-1.000 et=99.900</Score>
+<Score et="100.3">Sebastian Vorhauer(29) lap=0 point=2 t=-1.000 et=100.260</Score>
+<Score et="100.8">Bradley Duncan(10) lap=0 point=2 t=-1.000 et=100.660</Score>
+<Score et="101.0">Glenn Langley II(8) lap=0 point=2 t=-1.000 et=100.820</Score>
+<Score et="101.1">Callum Clark(26) lap=0 point=2 t=-1.000 et=100.980</Score>
+<Score et="102.1">Roydon Stapley(13) lap=0 point=1 t=-1.000 et=101.980</Score>
+<Score et="102.2">Ilkay Erkilincoglu(28) lap=0 point=2 t=-1.000 et=102.120</Score>
+<TrackLimits Driver="John Wainwright" ID="7" Lap="0" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="102.4">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="John Wainwright" ID="7" Lap="0" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="102.4">Invalid Lap Cut Track</TrackLimits>
+<Score et="103.2">Matt McMillan(23) lap=0 point=2 t=-1.000 et=103.120</Score>
+<Score et="103.7">FURY CBK#8875(16) lap=0 point=1 t=-1.000 et=103.600</Score>
+<Score et="104.0">Nauris Plavins(1) lap=0 point=2 t=-1.000 et=103.960</Score>
+<Score et="105.0">Kieran O&apos;Reilly(15) lap=0 point=2 t=-1.000 et=104.920</Score>
+<TrackLimits Driver="Dan Davis#8264" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="108.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Dan Davis#8264" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="108.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Nauris Plavins" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="110.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Nauris Plavins" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="110.1">No Further Action</TrackLimits>
+<Score et="111.4">Peter Love(5) lap=0 point=2 t=-1.000 et=111.220</Score>
+<Score et="111.5">Daniel Zlatnik(27) lap=0 point=2 t=-1.000 et=111.480</Score>
+<Score et="114.5">Gareth Anderson(11) lap=0 point=2 t=-1.000 et=114.420</Score>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="114.8">No Further Action</TrackLimits>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="114.8">No Further Action</TrackLimits>
+<Score et="114.9">Vince Schaefers(6) lap=0 point=2 t=-1.000 et=114.840</Score>
+<Score et="114.9">Paulo Vieira#6425(17) lap=0 point=2 t=-1.000 et=114.720</Score>
+<Score et="119.3">Jochen Cambre(14) lap=0 point=2 t=-1.000 et=119.220</Score>
+<Score et="124.6">John Wainwright(7) lap=0 point=2 t=-1.000 et=124.520</Score>
+<Score et="125.1">Mihai Daniel Ciubotariu(21) lap=0 point=2 t=-1.000 et=125.040</Score>
+<Score et="127.3">Matt Townsend(2) lap=1 point=1 t=-1.000 et=127.200</Score>
+<TrackLimits Driver="Callum Clark" ID="26" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="129.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Callum Clark" ID="26" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="129.6">No Further Action</TrackLimits>
+<Score et="130.8">Jon Ford(20) lap=0 point=2 t=-1.000 et=130.720</Score>
+<Score et="134.8">Andrew Phipps(4) lap=1 point=0 t=-1.000 et=134.700</Score>
+<TrackLimits Driver="Daniel Zlatnik" ID="27" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="136.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Daniel Zlatnik" ID="27" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="136.5">No Further Action</TrackLimits>
+<Score et="140.2">wesley klompstra(24) lap=1 point=0 t=-1.000 et=140.120</Score>
+<Score et="140.7">James Wright(3) lap=0 point=1 t=-1.000 et=140.580</Score>
+<Score et="141.2">FURY CBK#8875(16) lap=0 point=2 t=-1.000 et=141.100</Score>
+<TrackLimits Driver="Glenn Langley II" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="142.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Glenn Langley II" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="142.1">No Further Action</TrackLimits>
+<Score et="142.6">Dan Davis#8264(0) lap=1 point=0 t=-1.000 et=142.540</Score>
+<Score et="142.9">Ryan Fox#2045(25) lap=0 point=2 t=-1.000 et=142.880</Score>
+<Score et="143.7">Callum Clark(26) lap=1 point=0 t=-1.000 et=143.620</Score>
+<Score et="143.8">Roydon Stapley(13) lap=0 point=2 t=-1.000 et=143.740</Score>
+<Score et="145.6">Phil Hornsby(19) lap=1 point=1 t=-1.000 et=145.560</Score>
+<Score et="147.3">Benjamin Rook(22) lap=1 point=0 t=-1.000 et=147.220</Score>
+<Score et="147.7">Sebastian Vorhauer(29) lap=1 point=0 t=-1.000 et=147.600</Score>
+<TrackLimits Driver="Jon Ford" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="148.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Jon Ford" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="148.3">No Further Action</TrackLimits>
+<Score et="148.4">Kieran O&apos;Reilly(15) lap=1 point=0 t=-1.000 et=148.340</Score>
+<Score et="148.8">Glenn Langley II(8) lap=1 point=0 t=-1.000 et=148.560</Score>
+<Score et="148.9">Bradley Duncan(10) lap=1 point=0 t=-1.000 et=148.760</Score>
+<Score et="148.9">Ilkay Erkilincoglu(28) lap=1 point=0 t=-1.000 et=148.860</Score>
+<Score et="151.3">Matt McMillan(23) lap=1 point=0 t=-1.000 et=151.220</Score>
+<Score et="151.9">Nauris Plavins(1) lap=1 point=0 t=-1.000 et=151.880</Score>
+<TrackLimits Driver="Dan Davis#8264" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="154.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Dan Davis#8264" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="154.0">No Further Action</TrackLimits>
+<Sector Driver="Andrew Phipps" ID="4" Sector="1" Class="LMP2_ELMS" et="155.2">Andrew Phipps(4) set new best for sector 1</Sector>
+<Score et="155.2">Andrew Phipps(4) lap=1 point=1 t=20.463 et=155.160</Score>
+<TrackLimits Driver="Sebastian Vorhauer" ID="29" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="158.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Sebastian Vorhauer" ID="29" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="158.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Jon Ford" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="159.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Jon Ford" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="159.9">No Further Action</TrackLimits>
+<Score et="160.1">Peter Love(5) lap=1 point=0 t=-1.000 et=159.840</Score>
+<Score et="161.0">wesley klompstra(24) lap=1 point=1 t=20.896 et=161.000</Score>
+<TrackLimits Driver="Matt McMillan" ID="23" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="161.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Matt McMillan" ID="23" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="161.6">No Further Action</TrackLimits>
+<Score et="162.0">Vince Schaefers(6) lap=1 point=0 t=-1.000 et=161.940</Score>
+<Score et="162.5">Jochen Cambre(14) lap=1 point=0 t=-1.000 et=162.420</Score>
+<Score et="162.5">Gareth Anderson(11) lap=1 point=0 t=-1.000 et=162.480</Score>
+<Score et="162.7">Paulo Vieira#6425(17) lap=1 point=0 t=-1.000 et=162.460</Score>
+<Score et="163.4">Dan Davis#8264(0) lap=1 point=1 t=20.803 et=163.340</Score>
+<Score et="164.3">Callum Clark(26) lap=1 point=1 t=-1.000 et=164.240</Score>
+<Score et="165.8">Daniel Zlatnik(27) lap=1 point=0 t=-1.000 et=165.700</Score>
+<TrackLimits Driver="Callum Clark" ID="26" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="165.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Callum Clark" ID="26" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="165.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Glenn Langley II" ID="8" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="166.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Glenn Langley II" ID="8" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="166.3">No Further Action</TrackLimits>
+<Score et="167.5">Matt Townsend(2) lap=1 point=2 t=-1.000 et=167.480</Score>
+<Score et="169.7">Kieran O&apos;Reilly(15) lap=1 point=1 t=21.309 et=169.640</Score>
+<Sector Driver="Benjamin Rook" ID="22" Sector="1" Class="GT3" et="170.4">Benjamin Rook(22) set new best for sector 1</Sector>
+<Score et="170.4">Benjamin Rook(22) lap=1 point=1 t=23.174 et=170.400</Score>
+<Sector Driver="Sebastian Vorhauer" ID="29" Sector="1" Class="GT3" et="170.7">Sebastian Vorhauer(29) set new best for sector 1</Sector>
+<Score et="170.7">Sebastian Vorhauer(29) lap=1 point=1 t=23.041 et=170.640</Score>
+<Sector Driver="Ilkay Erkilincoglu" ID="28" Sector="1" Class="GT3" et="171.7">Ilkay Erkilincoglu(28) set new best for sector 1</Sector>
+<Score et="171.8">Ilkay Erkilincoglu(28) lap=1 point=1 t=22.828 et=171.680</Score>
+<Score et="171.9">Glenn Langley II(8) lap=1 point=1 t=23.082 et=171.640</Score>
+<Score et="171.9">Bradley Duncan(10) lap=1 point=1 t=23.039 et=171.780</Score>
+<Score et="172.6">Mihai Daniel Ciubotariu(21) lap=1 point=0 t=-1.000 et=172.480</Score>
+<Score et="172.8">John Wainwright(7) lap=1 point=0 t=-1.000 et=172.780</Score>
+<Score et="174.7">Matt McMillan(23) lap=1 point=1 t=23.412 et=174.640</Score>
+<Score et="175.1">Nauris Plavins(1) lap=1 point=1 t=23.153 et=175.040</Score>
+<Score et="177.6">James Wright(3) lap=0 point=2 t=-1.000 et=177.460</Score>
+<Incident et="177.9">Gareth Anderson(11) reported contact (160.57) with Immovable</Incident>
+<Score et="178.8">Jon Ford(20) lap=1 point=0 t=-1.000 et=178.720</Score>
+<TrackLimits Driver="FURY CBK#8875" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="179.0">No Further Action</TrackLimits>
+<TrackLimits Driver="FURY CBK#8875" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="179.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Gareth Anderson" ID="11" Lap="1" WarningPoints="1" CurrentPoints="1" Resolution="5" et="182.1">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="Gareth Anderson" ID="11" Lap="1" WarningPoints="1" CurrentPoints="1" Resolution="5" et="182.1">Invalid Lap Cut Track</TrackLimits>
+<Score et="183.4">Jochen Cambre(14) lap=1 point=1 t=20.960 et=183.380</Score>
+<Score et="183.4">Peter Love(5) lap=1 point=1 t=23.465 et=183.300</Score>
+<Score et="185.1">FURY CBK#8875(16) lap=1 point=0 t=-1.000 et=185.040</Score>
+<Score et="185.1">Vince Schaefers(6) lap=1 point=1 t=23.155 et=185.080</Score>
+<Score et="185.5">Phil Hornsby(19) lap=1 point=2 t=-1.000 et=185.440</Score>
+<Score et="185.9">Gareth Anderson(11) lap=1 point=1 t=-1.000 et=185.900</Score>
+<Score et="186.3">Paulo Vieira#6425(17) lap=1 point=1 t=23.598 et=186.060</Score>
+<Sector Driver="Andrew Phipps" ID="4" Sector="2" Class="LMP2_ELMS" et="189.6">Andrew Phipps(4) set new best for sector 2</Sector>
+<Score et="189.7">Andrew Phipps(4) lap=1 point=2 t=54.910 et=189.600</Score>
+<Score et="191.3">Daniel Zlatnik(27) lap=1 point=1 t=25.517 et=191.220</Score>
+<Score et="192.1">Roydon Stapley(13) lap=1 point=0 t=-1.000 et=192.100</Score>
+<Score et="193.5">Ryan Fox#2045(25) lap=1 point=0 t=-1.000 et=193.440</Score>
+<TrackLimits Driver="FURY CBK#8875" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="194.4">No Further Action</TrackLimits>
+<TrackLimits Driver="FURY CBK#8875" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="194.4">No Further Action</TrackLimits>
+<Score et="195.5">Mihai Daniel Ciubotariu(21) lap=1 point=1 t=22.970 et=195.440</Score>
+<Score et="195.8">John Wainwright(7) lap=1 point=1 t=22.952 et=195.740</Score>
+<Score et="196.4">wesley klompstra(24) lap=1 point=2 t=56.229 et=196.340</Score>
+<Score et="197.8">Dan Davis#8264(0) lap=1 point=2 t=55.265 et=197.800</Score>
+<Score et="198.5">Callum Clark(26) lap=1 point=2 t=54.862 et=198.480</Score>
+<Score et="201.6">Jon Ford(20) lap=1 point=1 t=22.838 et=201.560</Score>
+<TrackLimits Driver="Matt McMillan" ID="23" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="202.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Matt McMillan" ID="23" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="202.4">No Further Action</TrackLimits>
+<Score et="204.7">Kieran O&apos;Reilly(15) lap=1 point=2 t=56.391 et=204.720</Score>
+<Score et="207.2">FURY CBK#8875(16) lap=1 point=1 t=22.135 et=207.180</Score>
+<Sector Driver="Benjamin Rook" ID="22" Sector="2" Class="GT3" et="209.1">Benjamin Rook(22) set new best for sector 2</Sector>
+<Score et="209.1">Benjamin Rook(22) lap=1 point=2 t=61.877 et=209.100</Score>
+<Sector Driver="Sebastian Vorhauer" ID="29" Sector="2" Class="GT3" et="209.3">Sebastian Vorhauer(29) set new best for sector 2</Sector>
+<Score et="209.4">Sebastian Vorhauer(29) lap=1 point=2 t=61.712 et=209.320</Score>
+<Sector Driver="Ilkay Erkilincoglu" ID="28" Sector="2" Class="GT3" et="209.7">Ilkay Erkilincoglu(28) set new best for sector 2</Sector>
+<Score et="209.7">Ilkay Erkilincoglu(28) lap=1 point=2 t=60.833 et=209.680</Score>
+<Score et="210.0">Glenn Langley II(8) lap=1 point=2 t=61.229 et=209.780</Score>
+<Score et="210.1">Bradley Duncan(10) lap=1 point=2 t=61.248 et=210.000</Score>
+<Score et="213.4">Matt McMillan(23) lap=1 point=2 t=62.057 et=213.280</Score>
+<Score et="213.6">Nauris Plavins(1) lap=1 point=2 t=61.635 et=213.520</Score>
+<Score et="215.2">Matt Townsend(2) lap=2 point=0 t=-1.000 et=215.140</Score>
+<TrackLimits Driver="James Wright" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="215.3">No Further Action</TrackLimits>
+<TrackLimits Driver="James Wright" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="215.3">No Further Action</TrackLimits>
+<Score et="215.8">Roydon Stapley(13) lap=1 point=1 t=23.564 et=215.660</Score>
+<Score et="217.3">Ryan Fox#2045(25) lap=1 point=1 t=23.786 et=217.220</Score>
+<Score et="218.2">Jochen Cambre(14) lap=1 point=2 t=55.689 et=218.120</Score>
+<TrackLimits Driver="Nauris Plavins" ID="1" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="218.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Nauris Plavins" ID="1" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="218.7">No Further Action</TrackLimits>
+<Score et="220.7">James Wright(3) lap=1 point=0 t=-1.000 et=220.620</Score>
+<Score et="223.3">Vince Schaefers(6) lap=1 point=2 t=61.276 et=223.200</Score>
+<Score et="223.8">Peter Love(5) lap=1 point=2 t=63.849 et=223.680</Score>
+<Score et="225.2">Paulo Vieira#6425(17) lap=1 point=2 t=62.519 et=224.980</Score>
+<Score et="225.2">Gareth Anderson(11) lap=1 point=2 t=-1.000 et=225.140</Score>
+<TrackLimits Driver="Matt Townsend" ID="2" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="225.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Matt Townsend" ID="2" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="225.6">No Further Action</TrackLimits>
+<TrackLimits Driver="James Wright" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="230.2">No Further Action</TrackLimits>
+<TrackLimits Driver="James Wright" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="230.2">No Further Action</TrackLimits>
+<Sector Driver="Andrew Phipps" ID="4" Sector="3" Class="LMP2_ELMS" et="230.3">Andrew Phipps(4) set new best for sector 3</Sector>
+<Score et="230.3">Andrew Phipps(4) lap=2 point=0 t=95.589 et=230.280</Score>
+<TrackLimits Driver="Matt McMillan" ID="23" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="230.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Matt McMillan" ID="23" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="230.6">No Further Action</TrackLimits>
+<Score et="232.0">Daniel Zlatnik(27) lap=1 point=2 t=66.259 et=231.960</Score>
+<Score et="233.0">Phil Hornsby(19) lap=2 point=0 t=-1.000 et=232.940</Score>
+<Score et="233.8">Mihai Daniel Ciubotariu(21) lap=1 point=2 t=61.255 et=233.720</Score>
+<Score et="234.3">John Wainwright(7) lap=1 point=2 t=61.432 et=234.220</Score>
+<TrackLimits Driver="FURY CBK#8875" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="235.9">No Further Action</TrackLimits>
+<TrackLimits Driver="FURY CBK#8875" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="235.9">No Further Action</TrackLimits>
+<Score et="238.0">Matt Townsend(2) lap=2 point=1 t=22.845 et=238.000</Score>
+<Score et="238.1">wesley klompstra(24) lap=2 point=0 t=97.936 et=238.040</Score>
+<Sector Driver="Callum Clark" ID="26" Sector="3" Class="LMP2_ELMS" et="238.8">Callum Clark(26) set new best for sector 3</Sector>
+<Score et="238.8">Callum Clark(26) lap=2 point=0 t=95.132 et=238.740</Score>
+<Score et="239.0">Dan Davis#8264(0) lap=2 point=0 t=96.370 et=238.900</Score>
+<Score et="240.1">Jon Ford(20) lap=1 point=2 t=61.355 et=240.060</Score>
+<Score et="241.7">James Wright(3) lap=1 point=1 t=21.027 et=241.640</Score>
+<Score et="242.5">FURY CBK#8875(16) lap=1 point=2 t=57.375 et=242.420</Score>
+<Score et="246.1">Kieran O&apos;Reilly(15) lap=2 point=0 t=97.668 et=246.000</Score>
+<Score et="250.2">Andrew Phipps(4) lap=2 point=1 t=-1.000 et=250.140</Score>
+<TrackLimits Driver="Andrew Phipps" ID="4" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="254.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Andrew Phipps" ID="4" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="254.0">No Further Action</TrackLimits>
+<Score et="254.6">Roydon Stapley(13) lap=1 point=2 t=62.437 et=254.520</Score>
+<Sector Driver="Benjamin Rook" ID="22" Sector="3" Class="GT3" et="254.7">Benjamin Rook(22) set new best for sector 3</Sector>
+<Sector Driver="Ilkay Erkilincoglu" ID="28" Sector="3" Class="GT3" et="254.7">Ilkay Erkilincoglu(28) set new best for sector 3</Sector>
+<Score et="254.8">Benjamin Rook(22) lap=2 point=0 t=107.387 et=254.620</Score>
+<Score et="254.8">Ilkay Erkilincoglu(28) lap=2 point=0 t=105.777 et=254.640</Score>
+<Score et="255.1">Sebastian Vorhauer(29) lap=2 point=0 t=107.407 et=255.000</Score>
+<Score et="256.0">Bradley Duncan(10) lap=2 point=0 t=107.133 et=255.880</Score>
+<Score et="256.5">Phil Hornsby(19) lap=2 point=1 t=-1.000 et=256.460</Score>
+<Score et="256.6">Ryan Fox#2045(25) lap=1 point=2 t=63.101 et=256.540</Score>
+<Score et="256.8">Glenn Langley II(8) lap=2 point=0 t=108.014 et=256.580</Score>
+<TrackLimits Driver="Phil Hornsby" ID="19" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="257.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Phil Hornsby" ID="19" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="257.9">No Further Action</TrackLimits>
+<Score et="258.5">wesley klompstra(24) lap=2 point=1 t=-1.000 et=258.420</Score>
+<Sector Driver="Callum Clark" ID="26" Sector="1" Class="LMP2_ELMS" et="258.7">Callum Clark(26) set new best for sector 1</Sector>
+<Score et="258.7">Callum Clark(26) lap=2 point=1 t=19.906 et=258.660</Score>
+<Score et="259.0">Dan Davis#8264(0) lap=2 point=1 t=19.968 et=258.880</Score>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="259.5">No Further Action</TrackLimits>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="259.5">No Further Action</TrackLimits>
+<Score et="259.7">Matt McMillan(23) lap=2 point=0 t=108.370 et=259.600</Score>
+<Score et="259.9">Jochen Cambre(14) lap=2 point=0 t=97.382 et=259.820</Score>
+<Score et="260.4">Nauris Plavins(1) lap=2 point=0 t=108.450 et=260.340</Score>
+<Score et="266.4">Kieran O&apos;Reilly(15) lap=2 point=1 t=20.338 et=266.340</Score>
+<TrackLimits Driver="Sebastian Vorhauer" ID="29" Lap="2" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="267.6">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="Sebastian Vorhauer" ID="29" Lap="2" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="267.6">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="Jochen Cambre" ID="14" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="268.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Jochen Cambre" ID="14" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="268.8">No Further Action</TrackLimits>
+<Score et="268.8">Vince Schaefers(6) lap=2 point=0 t=106.855 et=268.780</Score>
+<Score et="270.3">Peter Love(5) lap=2 point=0 t=110.343 et=270.180</Score>
+<Score et="271.3">Paulo Vieira#6425(17) lap=2 point=0 t=108.632 et=271.080</Score>
+<Score et="271.4">Gareth Anderson(11) lap=2 point=0 t=-1.000 et=271.360</Score>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="273.1">No Further Action</TrackLimits>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="273.1">No Further Action</TrackLimits>
+<Sector Driver="Matt Townsend" ID="2" Sector="2" Class="GT3" et="276.0">Matt Townsend(2) set new best for sector 2</Sector>
+<Score et="276.0">Matt Townsend(2) lap=2 point=2 t=60.822 et=275.980</Score>
+<Score et="276.8">James Wright(3) lap=1 point=2 t=56.112 et=276.720</Score>
+<Sector Driver="Ilkay Erkilincoglu" ID="28" Sector="1" Class="GT3" et="277.2">Ilkay Erkilincoglu(28) set new best for sector 1</Sector>
+<Score et="277.3">Ilkay Erkilincoglu(28) lap=2 point=1 t=22.563 et=277.200</Score>
+<Score et="277.4">Benjamin Rook(22) lap=2 point=1 t=22.697 et=277.320</Score>
+<Incident et="277.9">Gareth Anderson(11) reported contact (124.46) with Immovable</Incident>
+<Score et="278.0">Sebastian Vorhauer(29) lap=2 point=1 t=-1.000 et=277.960</Score>
+<Score et="278.5">Bradley Duncan(10) lap=2 point=1 t=-1.000 et=278.400</Score>
+<Sector Driver="Glenn Langley II" ID="8" Sector="1" Class="GT3" et="279.1">Glenn Langley II(8) set new best for sector 1</Sector>
+<Score et="279.1">Glenn Langley II(8) lap=2 point=1 t=22.399 et=278.980</Score>
+<Score et="279.6">Mihai Daniel Ciubotariu(21) lap=2 point=0 t=107.100 et=279.580</Score>
+<TrackLimits Driver="Gareth Anderson" ID="11" Lap="2" WarningPoints="0" CurrentPoints="1" Resolution="7" et="279.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Gareth Anderson" ID="11" Lap="2" WarningPoints="0" CurrentPoints="1" Resolution="7" et="279.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Bradley Duncan" ID="10" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="280.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Bradley Duncan" ID="10" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="280.1">No Further Action</TrackLimits>
+<Score et="280.1">John Wainwright(7) lap=2 point=0 t=107.323 et=280.100</Score>
+<Score et="280.3">Daniel Zlatnik(27) lap=2 point=0 t=114.524 et=280.220</Score>
+<Score et="280.3">Jochen Cambre(14) lap=2 point=1 t=20.431 et=280.240</Score>
+<Sector Driver="Matt McMillan" ID="23" Sector="1" Class="GT3" et="282.0">Matt McMillan(23) set new best for sector 1</Sector>
+<Score et="282.0">Matt McMillan(23) lap=2 point=1 t=22.378 et=281.960</Score>
+<Score et="283.1">Nauris Plavins(1) lap=2 point=1 t=22.729 et=283.060</Score>
+<Score et="283.8">FURY CBK#8875(16) lap=2 point=0 t=98.701 et=283.740</Score>
+<Score et="284.2">Andrew Phipps(4) lap=2 point=2 t=53.849 et=284.140</Score>
+<Score et="285.8">Jon Ford(20) lap=2 point=0 t=107.046 et=285.760</Score>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="288.0">No Further Action</TrackLimits>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="288.0">No Further Action</TrackLimits>
+<Sector Driver="Vince Schaefers" ID="6" Sector="1" Class="GT3" et="291.1">Vince Schaefers(6) set new best for sector 1</Sector>
+<Score et="291.2">Vince Schaefers(6) lap=2 point=1 t=22.328 et=291.120</Score>
+<Sector Driver="Callum Clark" ID="26" Sector="2" Class="LMP2_ELMS" et="292.4">Callum Clark(26) set new best for sector 2</Sector>
+<Score et="292.4">Callum Clark(26) lap=2 point=2 t=53.607 et=292.360</Score>
+<Score et="292.7">Dan Davis#8264(0) lap=2 point=2 t=53.699 et=292.600</Score>
+<Score et="293.0">Peter Love(5) lap=2 point=1 t=22.613 et=292.780</Score>
+<Score et="293.9">Paulo Vieira#6425(17) lap=2 point=1 t=22.561 et=293.640</Score>
+<Score et="294.2">Gareth Anderson(11) lap=2 point=1 t=22.813 et=294.160</Score>
+<Score et="296.1">Phil Hornsby(19) lap=2 point=2 t=63.108 et=296.040</Score>
+<Score et="296.2">wesley klompstra(24) lap=2 point=2 t=58.080 et=296.120</Score>
+<Score et="300.2">Kieran O&apos;Reilly(15) lap=2 point=2 t=54.125 et=300.120</Score>
+<Score et="301.8">Roydon Stapley(13) lap=2 point=0 t=109.642 et=301.740</Score>
+<Score et="302.2">Mihai Daniel Ciubotariu(21) lap=2 point=1 t=22.559 et=302.140</Score>
+<Score et="302.7">John Wainwright(7) lap=2 point=1 t=22.512 et=302.620</Score>
+<Score et="303.9">Ryan Fox#2045(25) lap=2 point=0 t=110.412 et=303.840</Score>
+<Score et="304.1">FURY CBK#8875(16) lap=2 point=1 t=-1.000 et=304.080</Score>
+<Score et="304.6">Daniel Zlatnik(27) lap=2 point=1 t=24.305 et=304.520</Score>
+<TrackLimits Driver="FURY CBK#8875" ID="16" Lap="2" WarningPoints="0.5" CurrentPoints="0.5" Resolution="5" et="308.0">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="FURY CBK#8875" ID="16" Lap="2" WarningPoints="0.5" CurrentPoints="0.5" Resolution="5" et="308.0">Invalid Lap Cut Track</TrackLimits>
+<Score et="308.4">Jon Ford(20) lap=2 point=1 t=22.665 et=308.420</Score>
+<TrackLimits Driver="Matt McMillan" ID="23" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="308.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Matt McMillan" ID="23" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="308.6">No Further Action</TrackLimits>
+<Score et="314.5">Jochen Cambre(14) lap=2 point=2 t=54.631 et=314.440</Score>
+<Sector Driver="Ilkay Erkilincoglu" ID="28" Sector="2" Class="GT3" et="315.1">Ilkay Erkilincoglu(28) set new best for sector 2</Sector>
+<Score et="315.1">Ilkay Erkilincoglu(28) lap=2 point=2 t=60.443 et=315.080</Score>
+<Score et="315.3">Benjamin Rook(22) lap=2 point=2 t=60.614 et=315.220</Score>
+<Score et="315.9">Sebastian Vorhauer(29) lap=2 point=2 t=-1.000 et=315.860</Score>
+<Score et="316.3">Bradley Duncan(10) lap=2 point=2 t=60.165 et=316.040</Score>
+<Sector Driver="Glenn Langley II" ID="8" Sector="2" Class="GT3" et="317.0">Glenn Langley II(8) set new best for sector 2</Sector>
+<Score et="317.0">Glenn Langley II(8) lap=2 point=2 t=60.216 et=316.800</Score>
+<Score et="318.1">James Wright(3) lap=2 point=0 t=97.388 et=318.000</Score>
+<TrackLimits Driver="Gareth Anderson" ID="11" Lap="2" WarningPoints="0" CurrentPoints="1" Resolution="7" et="318.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Gareth Anderson" ID="11" Lap="2" WarningPoints="0" CurrentPoints="1" Resolution="7" et="318.6">No Further Action</TrackLimits>
+<Score et="319.8">Matt McMillan(23) lap=2 point=2 t=60.214 et=319.800</Score>
+<Score et="321.3">Nauris Plavins(1) lap=2 point=2 t=60.853 et=321.200</Score>
+<Score et="322.0">Matt Townsend(2) lap=3 point=0 t=106.791 et=321.940</Score>
+<TrackLimits Driver="Gareth Anderson" ID="11" Lap="2" WarningPoints="0" CurrentPoints="1" Resolution="7" et="322.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Gareth Anderson" ID="11" Lap="2" WarningPoints="0" CurrentPoints="1" Resolution="7" et="322.9">No Further Action</TrackLimits>
+<Sector Driver="Andrew Phipps" ID="4" Sector="3" Class="LMP2_ELMS" et="324.1">Andrew Phipps(4) set new best for sector 3</Sector>
+<Score et="324.2">Andrew Phipps(4) lap=3 point=0 t=93.842 et=324.120</Score>
+<Score et="324.8">Roydon Stapley(13) lap=2 point=1 t=23.029 et=324.760</Score>
+<TrackLimits Driver="Glenn Langley II" ID="8" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="325.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Glenn Langley II" ID="8" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="325.4">No Further Action</TrackLimits>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="325.8">No Further Action</TrackLimits>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="325.8">No Further Action</TrackLimits>
+<Score et="327.1">Ryan Fox#2045(25) lap=2 point=1 t=23.219 et=327.060</Score>
+<Sector Driver="Vince Schaefers" ID="6" Sector="2" Class="GT3" et="328.5">Vince Schaefers(6) set new best for sector 2</Sector>
+<Score et="328.5">Vince Schaefers(6) lap=2 point=2 t=59.644 et=328.440</Score>
+<Score et="331.0">Peter Love(5) lap=2 point=2 t=60.660 et=330.840</Score>
+<Score et="331.7">Paulo Vieira#6425(17) lap=2 point=2 t=60.468 et=331.560</Score>
+<TrackLimits Driver="Matt Townsend" ID="2" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="332.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Matt Townsend" ID="2" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="332.0">No Further Action</TrackLimits>
+<Sector Driver="Callum Clark" ID="26" Sector="3" Class="LMP2_ELMS" et="332.2">Callum Clark(26) set new best for sector 3</Sector>
+<Score et="332.2">Callum Clark(26) lap=3 point=0 t=93.398 et=332.140</Score>
+<Score et="332.7">Gareth Anderson(11) lap=2 point=2 t=61.249 et=332.600</Score>
+<Score et="332.7">Dan Davis#8264(0) lap=3 point=0 t=93.723 et=332.640</Score>
+<TrackLimits Driver="Matt McMillan" ID="23" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="336.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Matt McMillan" ID="23" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="336.8">No Further Action</TrackLimits>
+<Score et="338.4">James Wright(3) lap=2 point=1 t=20.329 et=338.340</Score>
+<Score et="338.7">FURY CBK#8875(16) lap=2 point=2 t=-1.000 et=338.620</Score>
+<Score et="339.0">wesley klompstra(24) lap=3 point=0 t=100.837 et=338.880</Score>
+<Score et="340.2">Mihai Daniel Ciubotariu(21) lap=2 point=2 t=60.517 et=340.080</Score>
+<Score et="340.4">Kieran O&apos;Reilly(15) lap=3 point=0 t=94.362 et=340.360</Score>
+<Score et="340.9">John Wainwright(7) lap=2 point=2 t=60.653 et=340.760</Score>
+<Score et="342.3">Phil Hornsby(19) lap=3 point=0 t=109.254 et=342.180</Score>
+<Sector Driver="Andrew Phipps" ID="4" Sector="1" Class="LMP2_ELMS" et="343.9">Andrew Phipps(4) set new best for sector 1</Sector>
+<Score et="343.9">Andrew Phipps(4) lap=3 point=1 t=19.753 et=343.880</Score>
+<Score et="344.4">Matt Townsend(2) lap=3 point=1 t=22.411 et=344.360</Score>
+<Score et="345.3">Daniel Zlatnik(27) lap=2 point=2 t=64.991 et=345.200</Score>
+<Score et="346.3">Jon Ford(20) lap=2 point=2 t=60.452 et=346.220</Score>
+<Score et="352.1">Callum Clark(26) lap=3 point=1 t=19.901 et=352.040</Score>
+<Score et="352.5">Dan Davis#8264(0) lap=3 point=1 t=19.762 et=352.400</Score>
+<Score et="355.2">Jochen Cambre(14) lap=3 point=0 t=95.318 et=355.120</Score>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="356.1">No Further Action</TrackLimits>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="356.1">No Further Action</TrackLimits>
+<Sector Driver="Ilkay Erkilincoglu" ID="28" Sector="3" Class="GT3" et="359.8">Ilkay Erkilincoglu(28) set new best for sector 3</Sector>
+<Score et="359.8">Ilkay Erkilincoglu(28) lap=3 point=0 t=105.159 et=359.780</Score>
+<Score et="359.8">wesley klompstra(24) lap=3 point=1 t=20.936 et=359.820</Score>
+<Score et="360.2">Kieran O&apos;Reilly(15) lap=3 point=1 t=19.840 et=360.200</Score>
+<Score et="360.3">Benjamin Rook(22) lap=3 point=0 t=105.655 et=360.260</Score>
+<Score et="361.5">Sebastian Vorhauer(29) lap=3 point=0 t=-1.000 et=361.420</Score>
+<Score et="361.5">Bradley Duncan(10) lap=3 point=0 t=105.429 et=361.320</Score>
+<Score et="362.2">Glenn Langley II(8) lap=3 point=0 t=105.538 et=362.120</Score>
+<Score et="363.4">Roydon Stapley(13) lap=2 point=2 t=61.580 et=363.320</Score>
+<Score et="365.0">Phil Hornsby(19) lap=3 point=1 t=22.774 et=364.960</Score>
+<Score et="365.5">Matt McMillan(23) lap=3 point=0 t=105.905 et=365.500</Score>
+<Score et="365.9">Ryan Fox#2045(25) lap=2 point=2 t=62.011 et=365.860</Score>
+<Score et="367.3">Nauris Plavins(1) lap=3 point=0 t=106.904 et=367.240</Score>
+<Score et="372.2">James Wright(3) lap=2 point=2 t=54.099 et=372.100</Score>
+<Score et="373.3">Vince Schaefers(6) lap=3 point=0 t=104.431 et=373.220</Score>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="373.4">No Further Action</TrackLimits>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="373.4">No Further Action</TrackLimits>
+<Score et="375.3">Jochen Cambre(14) lap=3 point=1 t=20.051 et=375.180</Score>
+<Score et="376.8">Peter Love(5) lap=3 point=0 t=106.509 et=376.680</Score>
+<Score et="377.2">Paulo Vieira#6425(17) lap=3 point=0 t=105.892 et=376.980</Score>
+<Sector Driver="Andrew Phipps" ID="4" Sector="2" Class="LMP2_ELMS" et="377.5">Andrew Phipps(4) set new best for sector 2</Sector>
+<Score et="377.5">Andrew Phipps(4) lap=3 point=2 t=53.313 et=377.440</Score>
+<TrackLimits Driver="Nauris Plavins" ID="1" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="377.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Nauris Plavins" ID="1" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="377.6">No Further Action</TrackLimits>
+<Score et="378.2">Gareth Anderson(11) lap=3 point=0 t=106.809 et=378.160</Score>
+<Score et="379.1">FURY CBK#8875(16) lap=3 point=0 t=-1.000 et=379.100</Score>
+<Score et="382.3">Matt Townsend(2) lap=3 point=2 t=60.233 et=382.180</Score>
+<Score et="382.3">Ilkay Erkilincoglu(28) lap=3 point=1 t=22.411 et=382.200</Score>
+<Sector Driver="Benjamin Rook" ID="22" Sector="1" Class="GT3" et="382.4">Benjamin Rook(22) set new best for sector 1</Sector>
+<Score et="382.4">Benjamin Rook(22) lap=3 point=1 t=22.122 et=382.400</Score>
+<Sector Driver="Bradley Duncan" ID="10" Sector="1" Class="GT3" et="383.6">Bradley Duncan(10) set new best for sector 1</Sector>
+<Score et="383.6">Bradley Duncan(10) lap=3 point=1 t=22.059 et=383.380</Score>
+<Score et="383.8">Sebastian Vorhauer(29) lap=3 point=1 t=-1.000 et=383.700</Score>
+<Score et="384.4">Glenn Langley II(8) lap=3 point=1 t=22.196 et=384.300</Score>
+<Incident et="384.7">Gareth Anderson(11) reported contact (114.51) with Immovable</Incident>
+<TrackLimits Driver="Andrew Phipps" ID="4" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="384.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Andrew Phipps" ID="4" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="384.9">No Further Action</TrackLimits>
+<Score et="385.2">Mihai Daniel Ciubotariu(21) lap=3 point=0 t=105.555 et=385.120</Score>
+<Sector Driver="Callum Clark" ID="26" Sector="2" Class="LMP2_ELMS" et="385.4">Callum Clark(26) set new best for sector 2</Sector>
+<Score et="385.4">Callum Clark(26) lap=3 point=2 t=53.226 et=385.360</Score>
+<Score et="386.1">Dan Davis#8264(0) lap=3 point=2 t=53.372 et=386.000</Score>
+<Score et="386.2">John Wainwright(7) lap=3 point=0 t=106.100 et=386.200</Score>
+<TrackLimits Driver="Gareth Anderson" ID="11" Lap="3" WarningPoints="0" CurrentPoints="1" Resolution="7" et="386.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Gareth Anderson" ID="11" Lap="3" WarningPoints="0" CurrentPoints="1" Resolution="7" et="386.6">No Further Action</TrackLimits>
+<Score et="387.8">Matt McMillan(23) lap=3 point=1 t=22.262 et=387.760</Score>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="387.9">No Further Action</TrackLimits>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="387.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Sebastian Vorhauer" ID="29" Lap="3" WarningPoints="0.25" CurrentPoints="0.5" Resolution="5" et="388.6">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="Sebastian Vorhauer" ID="29" Lap="3" WarningPoints="0.25" CurrentPoints="0.5" Resolution="5" et="388.6">Invalid Lap Cut Track</TrackLimits>
+<Score et="390.0">Nauris Plavins(1) lap=3 point=1 t=22.641 et=389.880</Score>
+<Score et="391.4">Jon Ford(20) lap=3 point=0 t=105.554 et=391.320</Score>
+<Score et="393.1">Daniel Zlatnik(27) lap=3 point=0 t=112.785 et=393.000</Score>
+<Score et="393.6">Kieran O&apos;Reilly(15) lap=3 point=2 t=53.176 et=393.540</Score>
+<Score et="394.4">wesley klompstra(24) lap=3 point=2 t=55.496 et=394.380</Score>
+<Score et="395.3">Vince Schaefers(6) lap=3 point=1 t=22.089 et=395.300</Score>
+<TrackLimits Driver="Osian Horne-Edwards" ID="12" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="396.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Osian Horne-Edwards" ID="12" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="396.0">No Further Action</TrackLimits>
+<Score et="399.2">Peter Love(5) lap=3 point=1 t=22.425 et=399.100</Score>
+<Score et="399.4">FURY CBK#8875(16) lap=3 point=1 t=20.301 et=399.400</Score>
+<Score et="399.7">Paulo Vieira#6425(17) lap=3 point=1 t=-1.000 et=399.520</Score>
+<Score et="401.2">Gareth Anderson(11) lap=3 point=1 t=-1.000 et=401.120</Score>
+<TrackLimits Driver="Paulo Vieira#6425" ID="17" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="401.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Paulo Vieira#6425" ID="17" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="401.6">No Further Action</TrackLimits>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="402.1">No Further Action</TrackLimits>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="402.1">No Further Action</TrackLimits>
+<Score et="403.7">Phil Hornsby(19) lap=3 point=2 t=61.463 et=403.640</Score>
+<TrackLimits Driver="Gareth Anderson" ID="11" Lap="3" WarningPoints="0" CurrentPoints="1" Resolution="7" et="404.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Gareth Anderson" ID="11" Lap="3" WarningPoints="0" CurrentPoints="1" Resolution="7" et="404.7">No Further Action</TrackLimits>
+<Score et="407.4">Mihai Daniel Ciubotariu(21) lap=3 point=1 t=-1.000 et=407.400</Score>
+<Sector et="408.0">Benjamin Rook(22) reports new suspension damage</Sector>
+<Incident et="408.0">Benjamin Rook(22) reported contact (2538.01) with Immovable</Incident>
+<Score et="408.7">John Wainwright(7) lap=3 point=1 t=22.386 et=408.600</Score>
+<TrackLimits Driver="Mihai Daniel Ciubotariu" ID="21" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="408.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Mihai Daniel Ciubotariu" ID="21" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="408.9">No Further Action</TrackLimits>
+<Incident et="409.0">Benjamin Rook(22) reported contact (4.12) with Wing</Incident>
+<Incident et="409.0">Benjamin Rook(22) reported contact (36.46) with Wing</Incident>
+<Score et="409.2">Jochen Cambre(14) lap=3 point=2 t=53.963 et=409.100</Score>
+<Score et="409.8">Roydon Stapley(13) lap=3 point=0 t=107.958 et=409.700</Score>
+<Incident et="412.0">Benjamin Rook(22) reported contact (252.69) with Wing</Incident>
+<Score et="412.2">Osian Horne-Edwards(12) lap=0 point=1 t=-1.000 et=412.140</Score>
+<Score et="412.4">Ryan Fox#2045(25) lap=3 point=0 t=108.495 et=412.340</Score>
+<Score et="412.6">James Wright(3) lap=3 point=0 t=94.581 et=412.580</Score>
+<Score et="413.6">Jon Ford(20) lap=3 point=1 t=22.273 et=413.580</Score>
+<Score et="413.7">Benjamin Rook(22) lap=3 point=2 t=-1.000 et=413.610</Score>
+<Score et="413.7">Benjamin Rook(22) lap=4 point=0 t=-1.000 et=413.610</Score>
+<Score et="417.0">Daniel Zlatnik(27) lap=3 point=1 t=-1.000 et=416.920</Score>
+<Sector Driver="Andrew Phipps" ID="4" Sector="3" Class="LMP2_ELMS" et="417.2">Andrew Phipps(4) set new best for sector 3</Sector>
+<Score et="417.2">Andrew Phipps(4) lap=4 point=0 t=93.010 et=417.140</Score>
+<TrackLimits Driver="Daniel Zlatnik" ID="27" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="418.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Daniel Zlatnik" ID="27" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="418.6">No Further Action</TrackLimits>
+<Score et="419.6">Ilkay Erkilincoglu(28) lap=3 point=2 t=59.820 et=419.600</Score>
+<Sector Driver="Bradley Duncan" ID="10" Sector="2" Class="GT3" et="420.8">Bradley Duncan(10) set new best for sector 2</Sector>
+<Score et="420.8">Bradley Duncan(10) lap=3 point=2 t=59.303 et=420.620</Score>
+<Score et="421.9">Glenn Langley II(8) lap=3 point=2 t=59.662 et=421.780</Score>
+<Score et="422.6">Sebastian Vorhauer(29) lap=3 point=2 t=-1.000 et=422.520</Score>
+<Score et="425.2">Callum Clark(26) lap=4 point=0 t=93.007 et=425.160</Score>
+<Sector Driver="Dan Davis#8264" ID="0" Sector="3" Class="LMP2_ELMS" et="425.7">Dan Davis#8264(0) set new best for sector 3</Sector>
+<Score et="425.8">Dan Davis#8264(0) lap=4 point=0 t=93.024 et=425.660</Score>
+<Score et="425.8">Matt McMillan(23) lap=3 point=2 t=60.261 et=425.760</Score>
+<Score et="427.6">Matt Townsend(2) lap=4 point=0 t=105.663 et=427.600</Score>
+<TrackLimits Driver="Andrew Phipps" ID="4" Lap="4" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="428.0">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="Andrew Phipps" ID="4" Lap="4" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="428.0">Invalid Lap Cut Track</TrackLimits>
+<Score et="428.0">Nauris Plavins(1) lap=3 point=2 t=60.760 et=428.000</Score>
+<Score et="432.4">Roydon Stapley(13) lap=3 point=1 t=22.662 et=432.360</Score>
+<Score et="432.5">James Wright(3) lap=3 point=1 t=19.841 et=432.420</Score>
+<Score et="432.7">Vince Schaefers(6) lap=3 point=2 t=59.404 et=432.620</Score>
+<Score et="433.5">FURY CBK#8875(16) lap=3 point=2 t=54.311 et=433.400</Score>
+<Score et="433.5">Kieran O&apos;Reilly(15) lap=4 point=0 t=93.063 et=433.420</Score>
+<Score et="435.3">Ryan Fox#2045(25) lap=3 point=1 t=22.899 et=435.240</Score>
+<Score et="435.5">wesley klompstra(24) lap=4 point=0 t=96.504 et=435.380</Score>
+<Score et="436.9">Peter Love(5) lap=3 point=2 t=60.114 et=436.800</Score>
+<Score et="437.1">Andrew Phipps(4) lap=4 point=1 t=-1.000 et=436.940</Score>
+<Score et="437.7">Paulo Vieira#6425(17) lap=3 point=2 t=60.513 et=437.500</Score>
+<Score et="439.4">Gareth Anderson(11) lap=3 point=2 t=61.169 et=439.320</Score>
+<TrackLimits Driver="Osian Horne-Edwards" ID="12" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="441.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Osian Horne-Edwards" ID="12" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="441.6">No Further Action</TrackLimits>
+<Score et="445.0">Callum Clark(26) lap=4 point=1 t=19.778 et=444.920</Score>
+<Score et="445.3">Mihai Daniel Ciubotariu(21) lap=3 point=2 t=60.058 et=445.180</Score>
+<Sector Driver="Dan Davis#8264" ID="0" Sector="1" Class="LMP2_ELMS" et="445.4">Dan Davis#8264(0) set new best for sector 1</Sector>
+<Score et="445.4">Dan Davis#8264(0) lap=4 point=1 t=19.668 et=445.320</Score>
+<Score et="446.7">John Wainwright(7) lap=3 point=2 t=60.426 et=446.640</Score>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="4" WarningPoints="0.75" CurrentPoints="0.75" Resolution="5" et="446.8">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="wesley klompstra" ID="24" Lap="4" WarningPoints="0.75" CurrentPoints="0.75" Resolution="5" et="446.8">Invalid Lap Cut Track</TrackLimits>
+<Score et="449.4">Phil Hornsby(19) lap=4 point=0 t=107.101 et=449.280</Score>
+<Score et="449.5">Jochen Cambre(14) lap=4 point=0 t=94.370 et=449.500</Score>
+<Score et="449.9">Matt Townsend(2) lap=4 point=1 t=-1.000 et=449.860</Score>
+<Score et="451.6">Jon Ford(20) lap=3 point=2 t=60.254 et=451.560</Score>
+<Score et="453.3">Kieran O&apos;Reilly(15) lap=4 point=1 t=19.777 et=453.200</Score>
+<TrackLimits Driver="Matt Townsend" ID="2" Lap="4" WarningPoints="0.5" CurrentPoints="0.5" Resolution="5" et="455.3">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="Matt Townsend" ID="2" Lap="4" WarningPoints="0.5" CurrentPoints="0.5" Resolution="5" et="455.3">Invalid Lap Cut Track</TrackLimits>
+<Score et="455.7">wesley klompstra(24) lap=4 point=1 t=-1.000 et=455.620</Score>
+<Score et="456.2">Osian Horne-Edwards(12) lap=0 point=2 t=-1.000 et=456.120</Score>
+<Score et="456.4">Daniel Zlatnik(27) lap=3 point=2 t=63.351 et=456.360</Score>
+<TrackLimits Driver="Jon Ford" ID="20" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="459.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Jon Ford" ID="20" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="459.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Daniel Zlatnik" ID="27" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="464.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Daniel Zlatnik" ID="27" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="464.1">No Further Action</TrackLimits>
+<Score et="464.4">Benjamin Rook(22) lap=4 point=1 t=-1.000 et=464.360</Score>
+<Score et="464.5">Ilkay Erkilincoglu(28) lap=4 point=0 t=104.597 et=464.380</Score>
+<Score et="465.8">Bradley Duncan(10) lap=4 point=0 t=104.351 et=465.660</Score>
+<Score et="465.9">James Wright(3) lap=3 point=2 t=53.241 et=465.820</Score>
+<Sector Driver="Glenn Langley II" ID="8" Sector="3" Class="GT3" et="466.6">Glenn Langley II(8) set new best for sector 3</Sector>
+<Score et="466.6">Glenn Langley II(8) lap=4 point=0 t=104.337 et=466.440</Score>
+<Score et="468.0">Sebastian Vorhauer(29) lap=4 point=0 t=-1.000 et=467.940</Score>
+<Score et="469.5">Jochen Cambre(14) lap=4 point=1 t=19.980 et=469.480</Score>
+<Score et="470.5">wesley klompstra(24) lap=4 point=2 t=-1.000 et=469.601</Score>
+<Score et="470.5">wesley klompstra(24) lap=5 point=0 t=-1.000 et=469.601</Score>
+<Score et="470.7">Roydon Stapley(13) lap=3 point=2 t=60.966 et=470.660</Score>
+<Score et="470.8">Matt McMillan(23) lap=4 point=0 t=105.255 et=470.760</Score>
+<Score et="470.8">Andrew Phipps(4) lap=4 point=2 t=-1.000 et=470.760</Score>
+<Score et="472.3">Phil Hornsby(19) lap=4 point=1 t=22.917 et=472.200</Score>
+<Score et="473.7">Nauris Plavins(1) lap=4 point=0 t=106.345 et=473.580</Score>
+<Score et="473.7">FURY CBK#8875(16) lap=4 point=0 t=94.609 et=473.700</Score>
+<Score et="473.9">Ryan Fox#2045(25) lap=3 point=2 t=61.451 et=473.780</Score>
+<TrackLimits Driver="Osian Horne-Edwards" ID="12" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="475.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Osian Horne-Edwards" ID="12" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="475.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Ilkay Erkilincoglu" ID="28" Lap="4" WarningPoints="0.5" CurrentPoints="0.5" Resolution="5" et="476.8">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="Ilkay Erkilincoglu" ID="28" Lap="4" WarningPoints="0.5" CurrentPoints="0.5" Resolution="5" et="476.8">Invalid Lap Cut Track</TrackLimits>
+<Sector Driver="Vince Schaefers" ID="6" Sector="3" Class="GT3" et="477.3">Vince Schaefers(6) set new best for sector 3</Sector>
+<Score et="477.3">Vince Schaefers(6) lap=4 point=0 t=104.030 et=477.240</Score>
+<Score et="478.4">Callum Clark(26) lap=4 point=2 t=53.167 et=478.320</Score>
+<Score et="478.8">Dan Davis#8264(0) lap=4 point=2 t=53.098 et=478.760</Score>
+<Score et="482.3">Peter Love(5) lap=4 point=0 t=105.457 et=482.140</Score>
+<TrackLimits Driver="Matt McMillan" ID="23" Lap="4" WarningPoints="0.5" CurrentPoints="0.5" Resolution="5" et="482.8">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="Matt McMillan" ID="23" Lap="4" WarningPoints="0.5" CurrentPoints="0.5" Resolution="5" et="482.8">Invalid Lap Cut Track</TrackLimits>
+<Score et="483.1">Paulo Vieira#6425(17) lap=4 point=0 t=105.985 et=482.960</Score>
+<Score et="485.0">Gareth Anderson(11) lap=4 point=0 t=106.704 et=484.860</Score>
+<Sector Driver="Kieran O'Reilly" ID="15" Sector="2" Class="LMP2_ELMS" et="486.4">Kieran O&apos;Reilly(15) set new best for sector 2</Sector>
+<Score et="486.4">Kieran O&apos;Reilly(15) lap=4 point=2 t=52.917 et=486.340</Score>
+<Score et="486.7">Ilkay Erkilincoglu(28) lap=4 point=1 t=-1.000 et=486.660</Score>
+<Score et="487.9">Matt Townsend(2) lap=4 point=2 t=-1.000 et=487.800</Score>
+<Score et="487.9">Bradley Duncan(10) lap=4 point=1 t=-1.000 et=487.760</Score>
+<Score et="488.9">Glenn Langley II(8) lap=4 point=1 t=22.334 et=488.780</Score>
+<Sector et="490.0">Benjamin Rook(22) reports new suspension damage</Sector>
+<Incident et="490.0">Benjamin Rook(22) reported contact (6385.88) with Immovable</Incident>
+<Score et="490.3">Sebastian Vorhauer(29) lap=4 point=1 t=22.368 et=490.300</Score>
+<Score et="490.5">Mihai Daniel Ciubotariu(21) lap=4 point=0 t=105.129 et=490.260</Score>
+<Score et="491.3">Matt McMillan(23) lap=4 point=1 t=-1.000 et=491.254</Score>
+<Score et="491.3">Matt McMillan(23) lap=4 point=2 t=-1.000 et=491.254</Score>
+<Score et="491.3">Matt McMillan(23) lap=5 point=0 t=-1.000 et=491.254</Score>
+<TrackLimits Driver="Bradley Duncan" ID="10" Lap="4" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="492.0">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="Bradley Duncan" ID="10" Lap="4" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="492.0">Invalid Lap Cut Track</TrackLimits>
+<Score et="492.0">John Wainwright(7) lap=4 point=0 t=105.771 et=491.980</Score>
+<Score et="493.3">Benjamin Rook(22) lap=4 point=2 t=-1.000 et=493.197</Score>
+<Score et="493.3">Benjamin Rook(22) lap=5 point=0 t=-1.000 et=493.197</Score>
+<TrackLimits Driver="Paulo Vieira#6425" ID="17" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="493.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Paulo Vieira#6425" ID="17" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="493.5">No Further Action</TrackLimits>
+<Score et="493.7">FURY CBK#8875(16) lap=4 point=1 t=19.974 et=493.680</Score>
+<Score et="496.9">Nauris Plavins(1) lap=4 point=1 t=23.213 et=496.800</Score>
+<Score et="496.9">Jon Ford(20) lap=4 point=0 t=105.501 et=496.820</Score>
+<Score et="499.4">Vince Schaefers(6) lap=4 point=1 t=22.131 et=499.380</Score>
+<Score et="503.0">Jochen Cambre(14) lap=4 point=2 t=53.441 et=502.940</Score>
+<Score et="504.0">Daniel Zlatnik(27) lap=4 point=0 t=110.909 et=503.920</Score>
+<Score et="504.6">Peter Love(5) lap=4 point=1 t=22.273 et=504.420</Score>
+<Score et="505.7">Paulo Vieira#6425(17) lap=4 point=1 t=22.553 et=505.520</Score>
+<Score et="505.8">Osian Horne-Edwards(12) lap=1 point=0 t=-1.000 et=505.720</Score>
+<Score et="506.1">James Wright(3) lap=4 point=0 t=93.393 et=505.980</Score>
+<Score et="507.7">Gareth Anderson(11) lap=4 point=1 t=22.782 et=507.640</Score>
+<Score et="510.5">Phil Hornsby(19) lap=4 point=2 t=61.188 et=510.480</Score>
+<Score et="510.6">Andrew Phipps(4) lap=5 point=0 t=-1.000 et=510.500</Score>
+<Score et="512.8">Mihai Daniel Ciubotariu(21) lap=4 point=1 t=22.482 et=512.740</Score>
+<Score et="514.6">John Wainwright(7) lap=4 point=1 t=-1.000 et=514.520</Score>
+<TrackLimits Driver="James Wright" ID="3" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="515.3">No Further Action</TrackLimits>
+<TrackLimits Driver="James Wright" ID="3" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="515.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Vince Schaefers" ID="6" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="516.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Vince Schaefers" ID="6" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="516.0">No Further Action</TrackLimits>
+<Score et="516.8">Roydon Stapley(13) lap=4 point=0 t=107.093 et=516.780</Score>
+<TrackLimits Driver="Osian Horne-Edwards" ID="12" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="517.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Osian Horne-Edwards" ID="12" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="517.3">No Further Action</TrackLimits>
+<TrackLimits Driver="John Wainwright" ID="7" Lap="4" WarningPoints="0.5" CurrentPoints="0.75" Resolution="5" et="518.4">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="John Wainwright" ID="7" Lap="4" WarningPoints="0.5" CurrentPoints="0.75" Resolution="5" et="518.4">Invalid Lap Cut Track</TrackLimits>
+<Score et="518.5">Dan Davis#8264(0) lap=5 point=0 t=92.802 et=518.460</Score>
+<Score et="518.9">Jon Ford(20) lap=4 point=1 t=22.087 et=518.900</Score>
+<Score et="519.4">Callum Clark(26) lap=5 point=0 t=94.156 et=519.300</Score>
+<Score et="520.1">Ryan Fox#2045(25) lap=4 point=0 t=107.736 et=520.080</Score>
+<Score et="525.7">Ilkay Erkilincoglu(28) lap=4 point=2 t=-1.000 et=525.620</Score>
+<Score et="525.8">James Wright(3) lap=4 point=1 t=19.810 et=525.780</Score>
+<Score et="526.1">Kieran O&apos;Reilly(15) lap=5 point=0 t=92.658 et=526.080</Score>
+<Score et="527.5">Glenn Langley II(8) lap=4 point=2 t=60.939 et=527.380</Score>
+<Score et="527.6">FURY CBK#8875(16) lap=4 point=2 t=53.795 et=527.500</Score>
+<Score et="528.0">Sebastian Vorhauer(29) lap=4 point=2 t=60.002 et=527.940</Score>
+<Score et="528.4">Bradley Duncan(10) lap=4 point=2 t=-1.000 et=528.140</Score>
+<Score et="529.1">Daniel Zlatnik(27) lap=4 point=1 t=25.136 et=529.040</Score>
+<Sector Driver="Andrew Phipps" ID="4" Sector="1" Class="LMP2_ELMS" et="529.9">Andrew Phipps(4) set new best for sector 1</Sector>
+<Score et="530.0">Andrew Phipps(4) lap=5 point=1 t=19.385 et=529.900</Score>
+<Score et="530.3">Osian Horne-Edwards(12) lap=1 point=1 t=24.557 et=530.280</Score>
+<Score et="531.0">Ryan Fox#2045(25) lap=4 point=1 t=-1.000 et=530.872</Score>
+<Score et="531.0">Ryan Fox#2045(25) lap=4 point=2 t=-1.000 et=530.872</Score>
+<Score et="531.0">Ryan Fox#2045(25) lap=5 point=0 t=-1.000 et=530.872</Score>
+<Score et="531.9">Roydon Stapley(13) lap=4 point=1 t=-1.000 et=531.821</Score>
+<Score et="531.9">Roydon Stapley(13) lap=4 point=2 t=-1.000 et=531.821</Score>
+<Score et="531.9">Roydon Stapley(13) lap=5 point=0 t=-1.000 et=531.821</Score>
+<Score et="533.5">Matt Townsend(2) lap=5 point=0 t=-1.000 et=533.380</Score>
+<Score et="534.3">Benjamin Rook(22) lap=5 point=1 t=-1.000 et=534.260</Score>
+<Score et="535.2">Nauris Plavins(1) lap=4 point=2 t=61.434 et=535.020</Score>
+<TrackLimits Driver="Peter Love" ID="5" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="535.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Peter Love" ID="5" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="535.3">No Further Action</TrackLimits>
+<Score et="538.4">Dan Davis#8264(0) lap=5 point=1 t=19.800 et=538.260</Score>
+<Score et="539.3">Callum Clark(26) lap=5 point=1 t=-1.000 et=539.280</Score>
+<Score et="539.7">Vince Schaefers(6) lap=4 point=2 t=62.445 et=539.700</Score>
+<TrackLimits Driver="Callum Clark" ID="26" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="540.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Callum Clark" ID="26" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="540.7">No Further Action</TrackLimits>
+<Score et="542.3">Peter Love(5) lap=4 point=2 t=60.038 et=542.180</Score>
+<Score et="543.3">Jochen Cambre(14) lap=5 point=0 t=93.811 et=543.300</Score>
+<Score et="543.4">Paulo Vieira#6425(17) lap=4 point=2 t=60.257 et=543.220</Score>
+<TrackLimits Driver="Daniel Zlatnik" ID="27" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="545.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Daniel Zlatnik" ID="27" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="545.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Matt Townsend" ID="2" Lap="5" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="545.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Matt Townsend" ID="2" Lap="5" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="545.6">No Further Action</TrackLimits>
+<Score et="545.8">Kieran O&apos;Reilly(15) lap=5 point=1 t=19.669 et=545.760</Score>
+<Score et="546.4">Gareth Anderson(11) lap=4 point=2 t=61.450 et=546.320</Score>
+<Score et="550.4">Mihai Daniel Ciubotariu(21) lap=4 point=2 t=60.112 et=550.360</Score>
+<Score et="550.6">Vince Schaefers(6) lap=5 point=0 t=-1.000 et=550.580</Score>
+<Score et="552.5">John Wainwright(7) lap=4 point=2 t=-1.000 et=552.440</Score>
+<TrackLimits Driver="Mihai Daniel Ciubotariu" ID="21" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="555.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Mihai Daniel Ciubotariu" ID="21" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="555.4">No Further Action</TrackLimits>
+<Score et="555.9">Matt Townsend(2) lap=5 point=1 t=22.446 et=555.820</Score>
+<Score et="556.0">Phil Hornsby(19) lap=5 point=0 t=106.605 et=555.900</Score>
+<Score et="556.5">Jon Ford(20) lap=4 point=2 t=59.613 et=556.420</Score>
+<Score et="559.5">James Wright(3) lap=4 point=2 t=53.423 et=559.400</Score>
+<Score et="563.2">Jochen Cambre(14) lap=5 point=1 t=19.860 et=563.160</Score>
+<Score et="563.5">Andrew Phipps(4) lap=5 point=2 t=52.889 et=563.400</Score>
+<TrackLimits Driver="Bradley Duncan" ID="10" Lap="4" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="563.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Bradley Duncan" ID="10" Lap="4" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="563.8">No Further Action</TrackLimits>
+<Score et="567.8">FURY CBK#8875(16) lap=5 point=0 t=94.059 et=567.760</Score>
+<Score et="569.5">Daniel Zlatnik(27) lap=4 point=2 t=65.594 et=569.500</Score>
+<Score et="569.8">Osian Horne-Edwards(12) lap=1 point=2 t=64.012 et=569.740</Score>
+<Score et="570.8">Ilkay Erkilincoglu(28) lap=5 point=0 t=-1.000 et=570.660</Score>
+<Score et="571.7">Dan Davis#8264(0) lap=5 point=2 t=53.198 et=571.660</Score>
+<Score et="572.0">Benjamin Rook(22) lap=5 point=2 t=-1.000 et=571.880</Score>
+<Score et="572.1">James Wright(3) lap=5 point=0 t=-1.000 et=571.517</Score>
+<TrackLimits Driver="Gareth Anderson" ID="11" Lap="4" WarningPoints="0.5" CurrentPoints="1.5" Resolution="5" et="572.9">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="Gareth Anderson" ID="11" Lap="4" WarningPoints="0.5" CurrentPoints="1.5" Resolution="5" et="572.9">Invalid Lap Cut Track</TrackLimits>
+<Score et="573.3">Sebastian Vorhauer(29) lap=5 point=0 t=105.330 et=573.260</Score>
+<Score et="573.8">Glenn Langley II(8) lap=5 point=0 t=107.275 et=573.720</Score>
+<Score et="574.5">Callum Clark(26) lap=5 point=2 t=55.147 et=574.460</Score>
+<Score et="575.3">Bradley Duncan(10) lap=5 point=0 t=-1.000 et=575.140</Score>
+<Score et="578.5">Phil Hornsby(19) lap=5 point=1 t=22.597 et=578.480</Score>
+<Sector Driver="Kieran O'Reilly" ID="15" Sector="2" Class="LMP2_ELMS" et="578.9">Kieran O&apos;Reilly(15) set new best for sector 2</Sector>
+<Score et="579.0">Kieran O&apos;Reilly(15) lap=5 point=2 t=52.805 et=578.900</Score>
+<TrackLimits Driver="Mihai Daniel Ciubotariu" ID="21" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="580.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Mihai Daniel Ciubotariu" ID="21" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="580.5">No Further Action</TrackLimits>
+<Score et="580.6">Nauris Plavins(1) lap=5 point=0 t=106.954 et=580.540</Score>
+<TrackLimits Driver="Sebastian Vorhauer" ID="29" Lap="5" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="583.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Sebastian Vorhauer" ID="29" Lap="5" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="583.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Osian Horne-Edwards" ID="12" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="587.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Osian Horne-Edwards" ID="12" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="587.6">No Further Action</TrackLimits>
+<Score et="587.7">FURY CBK#8875(16) lap=5 point=1 t=19.944 et=587.700</Score>
+<Score et="591.0">Peter Love(5) lap=5 point=0 t=-1.000 et=590.836</Score>
+<Score et="591.1">Paulo Vieira#6425(17) lap=5 point=0 t=107.959 et=590.920</Score>
+<Score et="593.0">Ilkay Erkilincoglu(28) lap=5 point=1 t=22.256 et=592.920</Score>
+<Score et="593.3">Matt Townsend(2) lap=5 point=2 t=59.863 et=593.240</Score>
+<Score et="593.7">Gareth Anderson(11) lap=5 point=0 t=-1.000 et=593.703</Score>
+<Score et="595.7">Sebastian Vorhauer(29) lap=5 point=1 t=22.367 et=595.640</Score>
+<Score et="596.0">Glenn Langley II(8) lap=5 point=1 t=22.096 et=595.820</Score>
+<Score et="596.6">Jochen Cambre(14) lap=5 point=2 t=53.279 et=596.580</Score>
+<Score et="597.5">Bradley Duncan(10) lap=5 point=1 t=22.232 et=597.380</Score>
+<Score et="598.1">John Wainwright(7) lap=5 point=0 t=-1.000 et=598.020</Score>
+<Score et="601.5">Jon Ford(20) lap=5 point=0 t=104.566 et=601.380</Score>
+<Sector Driver="Andrew Phipps" ID="4" Sector="3" Class="LMP2_ELMS" et="602.9">Andrew Phipps(4) set new best for sector 3</Sector>
+<Score et="602.9">Andrew Phipps(4) lap=6 point=0 t=92.314 et=602.820</Score>
+<Score et="602.9">Nauris Plavins(1) lap=5 point=1 t=22.331 et=602.880</Score>
+<Score et="607.9">Mihai Daniel Ciubotariu(21) lap=5 point=0 t=-1.000 et=607.685</Score>
+<Score et="611.4">Dan Davis#8264(0) lap=6 point=0 t=92.805 et=611.260</Score>
+<Score et="613.6">Paulo Vieira#6425(17) lap=5 point=1 t=22.434 et=613.360</Score>
+<Score et="615.9">Callum Clark(26) lap=6 point=0 t=96.504 et=615.820</Score>
+<Score et="616.3">Phil Hornsby(19) lap=5 point=2 t=60.358 et=616.240</Score>
+<Score et="617.0">Osian Horne-Edwards(12) lap=2 point=0 t=111.120 et=616.840</Score>
+<Score et="617.1">Benjamin Rook(22) lap=6 point=0 t=-1.000 et=617.020</Score>
+<Score et="618.6">Kieran O&apos;Reilly(15) lap=6 point=0 t=92.449 et=618.540</Score>
+<Score et="619.1">Nauris Plavins(1) lap=5 point=2 t=-1.000 et=619.058</Score>
+<Score et="619.1">Nauris Plavins(1) lap=6 point=0 t=-1.000 et=619.058</Score>
+<Score et="620.4">John Wainwright(7) lap=5 point=1 t=22.341 et=620.360</Score>
+<Score et="621.4">FURY CBK#8875(16) lap=5 point=2 t=53.600 et=621.360</Score>
+<Score et="622.4">Andrew Phipps(4) lap=6 point=1 t=19.500 et=622.320</Score>
+<Score et="623.7">Jon Ford(20) lap=5 point=1 t=22.251 et=623.640</Score>
+<Sector et="624.9">Callum Clark(26) reports new suspension damage</Sector>
+<Sector et="624.9">Callum Clark(26) reports new suspension damage</Sector>
+<Incident et="625.0">Callum Clark(26) reported contact (1059.14) with Immovable</Incident>
+<TrackLimits Driver="Osian Horne-Edwards" ID="12" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="627.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Osian Horne-Edwards" ID="12" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="627.1">No Further Action</TrackLimits>
+<Score et="628.7">Glenn Langley II(8) lap=5 point=2 t=-1.000 et=628.574</Score>
+<Score et="628.7">Glenn Langley II(8) lap=6 point=0 t=-1.000 et=628.574</Score>
+<Score et="630.3">Ilkay Erkilincoglu(28) lap=5 point=2 t=59.531 et=630.200</Score>
+<Score et="630.9">Dan Davis#8264(0) lap=6 point=1 t=19.581 et=630.840</Score>
+<Score et="631.5">Daniel Zlatnik(27) lap=5 point=0 t=-1.000 et=631.032</Score>
+<TrackLimits Driver="Callum Clark" ID="26" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="633.2">No Further Action</TrackLimits>
+<Score et="633.3">Callum Clark(26) lap=6 point=1 t=-1.000 et=632.577</Score>
+<Score et="633.3">Callum Clark(26) lap=6 point=2 t=-1.000 et=632.577</Score>
+<Score et="633.3">Callum Clark(26) lap=7 point=0 t=-1.000 et=632.577</Score>
+<TrackLimits Driver="Callum Clark" ID="26" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="633.3">No Further Action</TrackLimits>
+<Score et="633.6">Sebastian Vorhauer(29) lap=5 point=2 t=60.252 et=633.520</Score>
+<Sector Driver="Bradley Duncan" ID="10" Sector="2" Class="GT3" et="634.7">Bradley Duncan(10) set new best for sector 2</Sector>
+<Score et="634.7">Bradley Duncan(10) lap=5 point=2 t=59.451 et=634.600</Score>
+<Score et="636.8">Jochen Cambre(14) lap=6 point=0 t=93.451 et=636.760</Score>
+<Score et="638.2">Kieran O&apos;Reilly(15) lap=6 point=1 t=19.600 et=638.140</Score>
+<Score et="638.4">Matt Townsend(2) lap=6 point=0 t=104.971 et=638.360</Score>
+<Score et="639.3">Benjamin Rook(22) lap=6 point=1 t=22.214 et=639.220</Score>
+<Score et="639.9">Osian Horne-Edwards(12) lap=2 point=1 t=22.945 et=639.800</Score>
+<TrackLimits Driver="Paulo Vieira#6425" ID="17" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="644.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Paulo Vieira#6425" ID="17" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="644.3">No Further Action</TrackLimits>
+<Score et="648.0">Jochen Cambre(14) lap=6 point=1 t=-1.000 et=646.932</Score>
+<Score et="648.0">Jochen Cambre(14) lap=6 point=2 t=-1.000 et=646.932</Score>
+<Score et="648.0">Jochen Cambre(14) lap=7 point=0 t=-1.000 et=646.932</Score>
+<Score et="651.2">Paulo Vieira#6425(17) lap=5 point=2 t=60.149 et=651.080</Score>
+<TrackLimits Driver="Andrew Phipps" ID="4" Lap="7" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="655.8">No Further Action</TrackLimits>
+<Score et="655.8">Andrew Phipps(4) lap=6 point=2 t=-1.000 et=655.684</Score>
+<Score et="655.8">Andrew Phipps(4) lap=7 point=0 t=-1.000 et=655.684</Score>
+<TrackLimits Driver="Andrew Phipps" ID="4" Lap="7" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="655.8">No Further Action</TrackLimits>
+<Score et="658.3">John Wainwright(7) lap=5 point=2 t=60.257 et=658.280</Score>
+<Score et="659.1">Bradley Duncan(10) lap=6 point=0 t=-1.000 et=658.912</Score>
+<Score et="661.3">Jon Ford(20) lap=5 point=2 t=59.809 et=661.200</Score>
+<Score et="661.6">FURY CBK#8875(16) lap=6 point=0 t=93.776 et=661.540</Score>
+<Score et="661.7">Phil Hornsby(19) lap=6 point=0 t=105.769 et=661.660</Score>
+<Score et="664.1">Dan Davis#8264(0) lap=6 point=2 t=52.780 et=664.040</Score>
+<Sector et="664.5">Benjamin Rook(22) reports new suspension damage</Sector>
+<Incident et="664.6">Benjamin Rook(22) reported contact (6813.51) with Immovable</Incident>
+<TrackLimits Driver="Benjamin Rook" ID="22" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="667.8">No Further Action</TrackLimits>
+<Score et="667.8">Benjamin Rook(22) lap=6 point=2 t=-1.000 et=667.689</Score>
+<Score et="667.8">Benjamin Rook(22) lap=7 point=0 t=-1.000 et=667.689</Score>
+<TrackLimits Driver="Benjamin Rook" ID="22" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="667.8">No Further Action</TrackLimits>
+<Score et="670.6">FURY CBK#8875(16) lap=6 point=1 t=-1.000 et=670.555</Score>
+<Score et="670.6">FURY CBK#8875(16) lap=6 point=2 t=-1.000 et=670.555</Score>
+<Score et="670.6">FURY CBK#8875(16) lap=7 point=0 t=-1.000 et=670.555</Score>
+<Score et="671.0">Matt Townsend(2) lap=6 point=1 t=-1.000 et=670.035</Score>
+<Score et="671.0">Matt Townsend(2) lap=6 point=2 t=-1.000 et=670.035</Score>
+<Score et="671.0">Matt Townsend(2) lap=7 point=0 t=-1.000 et=670.035</Score>
+<TrackLimits Driver="Kieran O'Reilly" ID="15" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="672.3">No Further Action</TrackLimits>
+<Score et="672.3">Kieran O&apos;Reilly(15) lap=6 point=2 t=-1.000 et=672.184</Score>
+<Score et="672.3">Kieran O&apos;Reilly(15) lap=7 point=0 t=-1.000 et=672.184</Score>
+<TrackLimits Driver="Kieran O'Reilly" ID="15" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="672.3">No Further Action</TrackLimits>
+<Score et="675.0">Ilkay Erkilincoglu(28) lap=6 point=0 t=104.233 et=674.900</Score>
+<Score et="678.2">Phil Hornsby(19) lap=6 point=1 t=-1.000 et=677.708</Score>
+<Score et="678.2">Phil Hornsby(19) lap=6 point=2 t=-1.000 et=677.708</Score>
+<Score et="678.2">Phil Hornsby(19) lap=7 point=0 t=-1.000 et=677.708</Score>
+<Score et="678.8">Osian Horne-Edwards(12) lap=2 point=2 t=61.905 et=678.760</Score>
+<Score et="679.1">Sebastian Vorhauer(29) lap=6 point=0 t=105.840 et=679.100</Score>
+<Score et="684.8">Ilkay Erkilincoglu(28) lap=6 point=1 t=-1.000 et=684.145</Score>
+<Score et="684.8">Ilkay Erkilincoglu(28) lap=6 point=2 t=-1.000 et=684.145</Score>
+<Score et="684.8">Ilkay Erkilincoglu(28) lap=7 point=0 t=-1.000 et=684.145</Score>
+<Score et="689.3">Sebastian Vorhauer(29) lap=6 point=1 t=-1.000 et=688.858</Score>
+<Score et="689.3">Sebastian Vorhauer(29) lap=6 point=2 t=-1.000 et=688.858</Score>
+<Score et="689.3">Sebastian Vorhauer(29) lap=7 point=0 t=-1.000 et=688.858</Score>
+<Score et="696.7">Paulo Vieira#6425(17) lap=6 point=0 t=105.571 et=696.500</Score>
+<Score et="703.7">John Wainwright(7) lap=6 point=0 t=105.657 et=703.680</Score>
+<Score et="704.1">Dan Davis#8264(0) lap=7 point=0 t=92.793 et=704.060</Score>
+<Score et="708.6">Jon Ford(20) lap=6 point=0 t=-1.000 et=707.603</Score>
+<Score et="708.6">Jon Ford(20) lap=6 point=1 t=-1.000 et=707.603</Score>
+<Score et="708.6">Jon Ford(20) lap=6 point=2 t=-1.000 et=707.603</Score>
+<Score et="708.6">Jon Ford(20) lap=7 point=0 t=-1.000 et=707.603</Score>
+<Score et="711.8">Paulo Vieira#6425(17) lap=6 point=1 t=-1.000 et=711.583</Score>
+<Score et="711.8">Paulo Vieira#6425(17) lap=6 point=2 t=-1.000 et=711.583</Score>
+<Score et="711.8">Paulo Vieira#6425(17) lap=7 point=0 t=-1.000 et=711.583</Score>
+<TrackLimits Driver="Osian Horne-Edwards" ID="12" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="713.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Osian Horne-Edwards" ID="12" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="713.9">No Further Action</TrackLimits>
+<Score et="714.9">John Wainwright(7) lap=6 point=1 t=-1.000 et=714.218</Score>
+<Score et="714.9">John Wainwright(7) lap=6 point=2 t=-1.000 et=714.218</Score>
+<Score et="714.9">John Wainwright(7) lap=7 point=0 t=-1.000 et=714.218</Score>
+<Score et="715.8">Dan Davis#8264(0) lap=7 point=1 t=-1.000 et=714.300</Score>
+<Score et="715.8">Dan Davis#8264(0) lap=7 point=2 t=-1.000 et=714.300</Score>
+<Score et="715.8">Dan Davis#8264(0) lap=8 point=0 t=-1.000 et=714.300</Score>
+<Score et="725.6">Osian Horne-Edwards(12) lap=3 point=0 t=108.648 et=725.500</Score>
+</Stream>
+<MostLapsCompleted>8</MostLapsCompleted>
+<Driver>
+<Name>Andrew Phipps</Name>
+<Connected>1</Connected>
+<VehFile>397_25ELMS_ORECA07.VEH</VehFile>
+<UpgradeCode>08421000 00000000 00000000 00000000</UpgradeCode>
+<VehName>Oreca 07 ELMS Custom Team 2025 #397</VehName>
+<Category>ELMS 2025, LMP2_ELMS, Oreca 07</Category>
+<CarType>Oreca 07</CarType>
+<CarClass>LMP2_ELMS</CarClass>
+<CarNumber>10</CarNumber>
+<TeamName>Andrew Phipps</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>1</Position>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="3" et="--.---" topspeed="283.33" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="1" et="134.7000" s1="20.4629" s2="34.4473" s3="40.6790" topspeed="292.79" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">95.5892</Lap>
+<Lap num="3" p="1" et="230.2800" topspeed="294.59" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">93.8420</Lap>
+<Lap num="4" p="1" et="324.1201" s1="19.7534" s2="33.5594" s3="39.6971" topspeed="294.59" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">93.0100</Lap>
+<Lap num="5" p="2" et="417.1399" topspeed="294.59" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="6" p="1" et="510.5000" s1="19.3847" s2="33.5046" s3="39.4250" topspeed="295.04" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">92.3144</Lap>
+<Lap num="7" p="1" et="602.8201" s1="19.4998" topspeed="295.04" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>92.3144</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Kieran O&apos;Reilly</Name>
+<Connected>1</Connected>
+<VehFile>397_25ELMS_ORECA07.VEH</VehFile>
+<UpgradeCode>08421000 00000000 00000000 00000000</UpgradeCode>
+<VehName>Oreca 07 ELMS Custom Team 2025 #397</VehName>
+<Category>ELMS 2025, LMP2_ELMS, Oreca 07</Category>
+<CarType>Oreca 07</CarType>
+<CarClass>LMP2_ELMS</CarClass>
+<CarNumber>74</CarNumber>
+<TeamName>Kieran O&apos;Reilly</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>2</Position>
+<ClassPosition>2</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="9" et="--.---" topspeed="281.52" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="4" et="148.3401" s1="21.3085" s2="35.0825" s3="41.2767" topspeed="289.63" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">97.6678</Lap>
+<Lap num="3" p="4" et="246.0000" s1="20.3383" s2="33.7870" s3="40.2368" topspeed="293.24" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">94.3620</Lap>
+<Lap num="4" p="4" et="340.3601" s1="19.8400" s2="33.3358" s3="39.8874" topspeed="294.14" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">93.0631</Lap>
+<Lap num="5" p="1" et="433.4199" s1="19.7774" s2="33.1392" s3="39.7415" topspeed="294.14" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">92.6581</Lap>
+<Lap num="6" p="2" et="526.0801" s1="19.6694" s2="33.1359" s3="39.6438" topspeed="294.59" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">92.4491</Lap>
+<Lap num="7" p="2" et="618.5400" s1="19.6003" topspeed="294.59" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>92.4491</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Dan Davis#8264</Name>
+<Connected>1</Connected>
+<VehFile>397_25ELMS_ORECA07.VEH</VehFile>
+<UpgradeCode>08421000 00000000 00000000 00000000</UpgradeCode>
+<VehName>Oreca 07 ELMS Custom Team 2025 #397</VehName>
+<Category>ELMS 2025, LMP2_ELMS, Oreca 07</Category>
+<CarType>Oreca 07</CarType>
+<CarClass>LMP2_ELMS</CarClass>
+<CarNumber>16</CarNumber>
+<TeamName>Dan Davis#8264</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>3</Position>
+<ClassPosition>3</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="5" et="--.---" topspeed="277.02" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="3" et="142.5400" s1="20.8032" s2="34.4622" s3="41.1049" topspeed="288.73" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">96.3703</Lap>
+<Lap num="3" p="2" et="238.8999" s1="19.9676" s2="33.7314" s3="40.0240" topspeed="294.59" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">93.7230</Lap>
+<Lap num="4" p="3" et="332.6399" s1="19.7620" s2="33.6101" s3="39.6520" topspeed="294.59" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">93.0240</Lap>
+<Lap num="5" p="1" et="425.6599" s1="19.6675" s2="33.4301" s3="39.7047" topspeed="295.04" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">92.8023</Lap>
+<Lap num="6" p="3" et="518.4600" s1="19.7996" s2="33.3987" s3="39.6064" topspeed="295.04" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">92.8047</Lap>
+<Lap num="7" p="3" et="611.2600" s1="19.5807" s2="33.1990" s3="40.0136" topspeed="295.04" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">92.7933</Lap>
+<Lap num="8" p="3" et="704.0601" topspeed="289.18" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>92.7933</BestLapTime>
+<Laps>8</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="8">PlayerControl,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Callum Clark</Name>
+<Connected>1</Connected>
+<VehFile>99_25_AO_E58B41E50.VEH</VehFile>
+<UpgradeCode>08421000 00000000 00000000 00000000</UpgradeCode>
+<VehName>AO by TF #99:ELMS25</VehName>
+<Category>ELMS 2025, LMP2_ELMS, Oreca 07</Category>
+<CarType>Oreca 07</CarType>
+<CarClass>LMP2_ELMS</CarClass>
+<CarNumber>55</CarNumber>
+<TeamName>Callum Clark</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>4</Position>
+<ClassPosition>4</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="6" et="--.---" topspeed="273.42" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="1" et="143.6201" topspeed="283.78" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">95.1315</Lap>
+<Lap num="3" p="1" et="238.7400" s1="19.9064" s2="33.7008" s3="39.7907" topspeed="292.79" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">93.3979</Lap>
+<Lap num="4" p="1" et="332.1399" s1="19.9014" s2="33.3242" s3="39.7817" topspeed="293.24" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">93.0072</Lap>
+<Lap num="5" p="2" et="425.1599" s1="19.7783" s2="33.3891" s3="40.9886" topspeed="293.24" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">94.1559</Lap>
+<Lap num="6" p="4" et="519.3000" topspeed="292.79" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">96.5043</Lap>
+<Lap num="7" p="4" et="615.8201" topspeed="293.24" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>93.0072</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>James Wright</Name>
+<Connected>1</Connected>
+<VehFile>397_25ELMS_ORECA07.VEH</VehFile>
+<UpgradeCode>08421000 00000000 00000000 00000000</UpgradeCode>
+<VehName>Oreca 07 ELMS Custom Team 2025 #397</VehName>
+<Category>ELMS 2025, LMP2_ELMS, Oreca 07</Category>
+<CarType>Oreca 07</CarType>
+<CarClass>LMP2_ELMS</CarClass>
+<CarNumber>46</CarNumber>
+<TeamName>James Wright</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>5</Position>
+<ClassPosition>5</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="27" et="--.---" topspeed="278.37" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="5" et="220.6201" s1="21.0269" s2="35.0851" s3="41.2761" topspeed="288.73" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">97.3881</Lap>
+<Lap num="3" p="5" et="318.0000" s1="20.3294" s2="33.7700" s3="40.4815" topspeed="294.14" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">94.5809</Lap>
+<Lap num="4" p="5" et="412.5801" s1="19.8413" s2="33.3992" s3="40.1530" topspeed="294.59" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">93.3935</Lap>
+<Lap num="5" p="5" et="505.9800" s1="19.8097" s2="33.6137" topspeed="295.04" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>93.3935</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Jochen Cambre</Name>
+<Connected>1</Connected>
+<VehFile>99_25_AO_E58B41E50.VEH</VehFile>
+<UpgradeCode>08421000 00000000 00000000 00000000</UpgradeCode>
+<VehName>AO by TF #99:ELMS25</VehName>
+<Category>ELMS 2025, LMP2_ELMS, Oreca 07</Category>
+<CarType>Oreca 07</CarType>
+<CarClass>LMP2_ELMS</CarClass>
+<CarNumber>180</CarNumber>
+<TeamName>Jochen Cambre</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>6</Position>
+<ClassPosition>6</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="17" et="--.---" topspeed="281.52" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="4" et="162.4199" s1="20.9601" s2="34.7289" s3="41.6931" topspeed="290.08" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">97.3822</Lap>
+<Lap num="3" p="5" et="259.8201" s1="20.4310" s2="34.1998" s3="40.6872" topspeed="291.89" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">95.3180</Lap>
+<Lap num="4" p="5" et="355.1201" s1="20.0505" s2="33.9122" s3="40.4073" topspeed="292.34" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">94.3700</Lap>
+<Lap num="5" p="6" et="449.5000" s1="19.9797" s2="33.4611" s3="40.3697" topspeed="292.79" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">93.8105</Lap>
+<Lap num="6" p="6" et="543.3000" s1="19.8598" s2="33.4196" s3="40.1713" topspeed="292.34" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">93.4507</Lap>
+<Lap num="7" p="6" et="636.7600" topspeed="286.48" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>93.4507</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>FURY CBK#8875</Name>
+<Connected>1</Connected>
+<VehFile>27_25_NIEL2EC0B7AF.VEH</VehFile>
+<UpgradeCode>08421000 00000000 00000000 00000000</UpgradeCode>
+<VehName>Nielsen Racing #27:ELMS25</VehName>
+<Category>ELMS 2025, LMP2_ELMS, Oreca 07</Category>
+<CarType>Oreca 07</CarType>
+<CarClass>LMP2_ELMS</CarClass>
+<CarNumber>13</CarNumber>
+<TeamName>FURY CBK#8875</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>7</Position>
+<ClassPosition>7</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="24" et="--.---" topspeed="273.42" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="7" et="185.0400" s1="22.1352" s2="35.2395" s3="41.3264" topspeed="285.13" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">98.7010</Lap>
+<Lap num="3" p="8" et="283.7400" topspeed="290.53" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="4" p="7" et="379.1001" s1="20.3015" s2="34.0092" s3="40.2979" topspeed="290.98" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">94.6086</Lap>
+<Lap num="5" p="7" et="473.7000" s1="19.9741" s2="33.8211" s3="40.2639" topspeed="290.98" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">94.0591</Lap>
+<Lap num="6" p="7" et="567.7600" s1="19.9442" s2="33.6561" s3="40.1755" topspeed="290.53" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">93.7758</Lap>
+<Lap num="7" p="7" et="661.5400" topspeed="285.13" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>93.7758</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,Stability=1</ControlAndAids>
+</Driver>
+<Driver>
+<Name>wesley klompstra</Name>
+<Connected>1</Connected>
+<VehFile>397_25ELMS_ORECA07.VEH</VehFile>
+<UpgradeCode>08421000 00000000 00000000 00000000</UpgradeCode>
+<VehName>Oreca 07 ELMS Custom Team 2025 #397</VehName>
+<Category>ELMS 2025, LMP2_ELMS, Oreca 07</Category>
+<CarType>Oreca 07</CarType>
+<CarClass>LMP2_ELMS</CarClass>
+<CarNumber>32</CarNumber>
+<TeamName>wesley klompstra</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>8</Position>
+<ClassPosition>8</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="4" et="--.---" topspeed="280.62" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="2" et="140.1201" s1="20.8960" s2="35.3334" s3="41.7062" topspeed="288.73" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">97.9356</Lap>
+<Lap num="3" p="7" et="238.0400" topspeed="290.53" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.8367</Lap>
+<Lap num="4" p="7" et="338.8799" s1="20.9362" s2="34.5596" s3="41.0081" topspeed="287.83" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">96.5039</Lap>
+<Lap num="5" p="7" et="435.3799" topspeed="290.98" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>96.5039</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Stability=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Vince Schaefers</Name>
+<Connected>1</Connected>
+<VehFile>397_24_HURACAN.VEH</VehFile>
+<UpgradeCode>84100400 00000000 00000000 00000000</UpgradeCode>
+<VehName>Huracan Custom Team 2024 #397</VehName>
+<Category>WEC 2024, GT3, Lamborghini Huracan LMGT3 Evo2</Category>
+<CarType>Lamborghini Huracan LMGT3 Evo2</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>69</CarNumber>
+<TeamName>Vince Schaefers</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>9</Position>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="16" et="--.---" topspeed="245.94" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="8" et="161.9399" s1="23.1555" s2="38.1206" s3="45.5789" topspeed="257.65" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">106.8549</Lap>
+<Lap num="3" p="9" et="268.7800" s1="22.3280" s2="37.3158" s3="44.7868" topspeed="265.31" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.4305</Lap>
+<Lap num="4" p="9" et="373.2200" s1="22.0890" s2="37.3155" s3="44.6254" topspeed="267.11" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.0298</Lap>
+<Lap num="5" p="9" et="477.2400" s1="22.1311" s2="40.3137" topspeed="267.56" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>104.0298</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Ilkay Erkilincoglu</Name>
+<Connected>1</Connected>
+<VehFile>397_25_LEXUS.VEH</VehFile>
+<UpgradeCode>42080200 00000000 00000000 00000000</UpgradeCode>
+<VehName>Lexus Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, Lexus RCF LMGT3</Category>
+<CarType>Lexus RCF LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>35</CarNumber>
+<TeamName>Ilkay Erkilincoglu</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>10</Position>
+<ClassPosition>2</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="12" et="--.---" topspeed="252.70" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="6" et="148.8601" s1="22.8278" s2="38.0053" s3="44.9441" topspeed="263.51" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.7772</Lap>
+<Lap num="3" p="9" et="254.6399" s1="22.5629" s2="37.8799" s3="44.7164" topspeed="266.21" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.1593</Lap>
+<Lap num="4" p="10" et="359.7800" s1="22.4108" s2="37.4095" s3="44.7765" topspeed="264.86" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.5967</Lap>
+<Lap num="5" p="12" et="464.3799" topspeed="265.31" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="6" p="10" et="570.6599" s1="22.2560" s2="37.2751" s3="44.7014" topspeed="265.31" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.2325</Lap>
+<Lap num="7" p="10" et="674.8999" topspeed="255.85" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>104.2325</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Glenn Langley II</Name>
+<Connected>1</Connected>
+<VehFile>397_25_LEXUS.VEH</VehFile>
+<UpgradeCode>42080200 00000000 00000000 00000000</UpgradeCode>
+<VehName>Lexus Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, Lexus RCF LMGT3</Category>
+<CarType>Lexus RCF LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>225</CarNumber>
+<TeamName>Glenn Langley II</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>11</Position>
+<ClassPosition>3</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="10" et="--.---" topspeed="246.84" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="10" et="148.5601" s1="23.0821" s2="38.1464" s3="46.7856" topspeed="259.45" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">108.0141</Lap>
+<Lap num="3" p="11" et="256.5801" s1="22.3993" s2="37.8163" s3="45.3220" topspeed="264.41" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.5376</Lap>
+<Lap num="4" p="9" et="362.1201" s1="22.1961" s2="37.4655" s3="44.6756" topspeed="264.86" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.3371</Lap>
+<Lap num="5" p="10" et="466.4399" s1="22.3344" s2="38.6048" s3="46.3355" topspeed="265.31" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">107.2747</Lap>
+<Lap num="6" p="10" et="573.7200" s1="22.0956" topspeed="265.31" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>104.3371</BestLapTime>
+<Laps>6</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="6">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Bradley Duncan</Name>
+<Connected>1</Connected>
+<VehFile>397_24_MUSTANG.VEH</VehFile>
+<UpgradeCode>42080200 00000000 00000000 00000000</UpgradeCode>
+<VehName>Mustang Custom Team 2024 #397</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>43</CarNumber>
+<TeamName>Bradley Duncan</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>12</Position>
+<ClassPosition>4</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="11" et="--.---" topspeed="248.64" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="7" et="148.7600" s1="23.0388" s2="38.2090" s3="45.8856" topspeed="259.45" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">107.1334</Lap>
+<Lap num="3" p="10" et="255.8799" topspeed="262.16" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.4287</Lap>
+<Lap num="4" p="9" et="361.3201" s1="22.0588" s2="37.2445" s3="45.0476" topspeed="262.61" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.3510</Lap>
+<Lap num="5" p="11" et="465.6599" topspeed="262.61" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="6" p="11" et="575.1399" s1="22.2316" s2="37.2198" topspeed="262.16" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>104.3510</BestLapTime>
+<Laps>6</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="6">PlayerControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Jon Ford</Name>
+<Connected>1</Connected>
+<VehFile>397_25_AMG.VEH</VehFile>
+<UpgradeCode>84100400 00000000 00000000 00000000</UpgradeCode>
+<VehName>Mercedes AMG Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>848</CarNumber>
+<TeamName>Jon Ford</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>13</Position>
+<ClassPosition>5</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="23" et="--.---" topspeed="251.35" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="10" et="178.7200" s1="22.8384" s2="38.5163" s3="45.6912" topspeed="263.51" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">107.0459</Lap>
+<Lap num="3" p="13" et="285.7600" s1="22.6645" s2="37.7874" s3="45.1022" topspeed="264.41" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.5540</Lap>
+<Lap num="4" p="16" et="391.3201" s1="22.2728" s2="37.9811" s3="45.2468" topspeed="264.86" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.5008</Lap>
+<Lap num="5" p="12" et="496.8201" s1="22.0869" s2="37.5257" s3="44.9538" topspeed="264.86" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.5664</Lap>
+<Lap num="6" p="13" et="601.3799" s1="22.2513" s2="37.5579" topspeed="265.31" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="7" p="13" et="707.6028" topspeed="0.00" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>104.5664</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="6">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+<ControlAndAids startLap="7" endLap="7">UnknownControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Matt Townsend</Name>
+<Connected>1</Connected>
+<VehFile>397_26_Z06GT3R.VEH</VehFile>
+<UpgradeCode>42080200 00000000 00000000 00000000</UpgradeCode>
+<VehName>Z06GT3R Custom Team 2026 #397</VehName>
+<Category>WEC 2026, GT3, Chevrolet Corvette Z06 LMGT3.R</Category>
+<CarType>Chevrolet Corvette Z06 LMGT3.R</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>85</CarNumber>
+<TeamName>Matt Townsend</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>14</Position>
+<ClassPosition>6</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="18" et="--.---" topspeed="59.01" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="1" et="43.3538" topspeed="250.90" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="3" p="10" et="215.1399" s1="22.8447" s2="37.9775" s3="45.9691" topspeed="262.16" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">106.7913</Lap>
+<Lap num="4" p="16" et="321.9399" s1="22.4114" s2="37.8219" s3="45.4299" topspeed="263.06" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.6632</Lap>
+<Lap num="5" p="18" et="427.6001" topspeed="263.96" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="6" p="14" et="533.3799" s1="22.4459" s2="37.4175" s3="45.1077" topspeed="263.96" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.9711</Lap>
+<Lap num="7" p="14" et="638.3601" topspeed="258.55" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>104.9711</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Mihai Daniel Ciubotariu</Name>
+<Connected>1</Connected>
+<VehFile>397_26_911GT3R.VEH</VehFile>
+<UpgradeCode>42080200 00000000 00000000 00000000</UpgradeCode>
+<VehName>911GT3R Custom Team 2026 #397</VehName>
+<Category>WEC 2026, GT3, Porsche 911 GT3 R LMGT3</Category>
+<CarType>Porsche 911 GT3 R LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>99</CarNumber>
+<TeamName>Mihai Daniel Ciubotariu</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>15</Position>
+<ClassPosition>7</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="21" et="--.---" topspeed="248.19" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="9" et="172.4800" s1="22.9702" s2="38.2847" s3="45.8448" topspeed="259.45" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">107.0996</Lap>
+<Lap num="3" p="13" et="279.5801" s1="22.5590" s2="37.9579" s3="45.0378" topspeed="262.16" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.5547</Lap>
+<Lap num="4" p="13" et="385.1201" topspeed="261.71" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.1292</Lap>
+<Lap num="5" p="14" et="490.2600" s1="22.4818" s2="37.6299" topspeed="262.16" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<BestLapTime>105.1292</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Matt McMillan</Name>
+<Connected>1</Connected>
+<VehFile>397_26_AMG.VEH</VehFile>
+<UpgradeCode>84100400 00000000 00000000 00000000</UpgradeCode>
+<VehName>Mercedes AMG Custom Team 2026 #397</VehName>
+<Category>WEC 2026, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>118</CarNumber>
+<TeamName>Matt McMillan</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>16</Position>
+<ClassPosition>8</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="13" et="--.---" topspeed="251.35" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="11" et="151.2200" s1="23.4122" s2="38.6443" s3="46.3132" topspeed="262.61" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">108.3697</Lap>
+<Lap num="3" p="13" et="259.6001" s1="22.3775" s2="37.8365" s3="45.6912" topspeed="264.86" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.9053</Lap>
+<Lap num="4" p="13" et="365.5000" s1="22.2622" s2="37.9993" s3="44.9937" topspeed="264.86" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.2551</Lap>
+<Lap num="5" p="14" et="470.7600" topspeed="265.31" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>105.2551</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Sebastian Vorhauer</Name>
+<Connected>1</Connected>
+<VehFile>397_26_911GT3R.VEH</VehFile>
+<UpgradeCode>42080200 00000000 00000000 00000000</UpgradeCode>
+<VehName>911GT3R Custom Team 2026 #397</VehName>
+<Category>WEC 2026, GT3, Porsche 911 GT3 R LMGT3</Category>
+<CarType>Porsche 911 GT3 R LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>25</CarNumber>
+<TeamName>Sebastian Vorhauer</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>17</Position>
+<ClassPosition>9</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="8" et="--.---" topspeed="243.24" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="8" et="147.6001" s1="23.0414" s2="38.6707" s3="45.6945" topspeed="253.15" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">107.4066</Lap>
+<Lap num="3" p="17" et="255.0000" topspeed="261.71" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="4" p="24" et="361.4199" topspeed="261.71" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="5" p="15" et="467.9399" s1="22.3684" s2="37.6334" s3="45.3284" topspeed="262.16" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.3302</Lap>
+<Lap num="6" p="17" et="573.2600" s1="22.3675" s2="37.8848" s3="45.5874" topspeed="261.71" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.8397</Lap>
+<Lap num="7" p="17" et="679.1001" topspeed="254.50" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>105.3302</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Peter Love</Name>
+<Connected>1</Connected>
+<VehFile>397_24_LEXUS.VEH</VehFile>
+<UpgradeCode>42080200 00000000 00000000 00000000</UpgradeCode>
+<VehName>Lexus Custom Team 2024 #397</VehName>
+<Category>WEC 2024, GT3, Lexus RCF LMGT3</Category>
+<CarType>Lexus RCF LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>19</CarNumber>
+<TeamName>Peter Love</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>18</Position>
+<ClassPosition>10</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="15" et="--.---" topspeed="249.09" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="15" et="159.8401" s1="23.4647" s2="40.3847" s3="46.4937" topspeed="259.45" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">110.3431</Lap>
+<Lap num="3" p="15" et="270.1799" s1="22.6133" s2="38.0465" s3="45.8494" topspeed="260.80" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">106.5092</Lap>
+<Lap num="4" p="14" et="376.6799" s1="22.4247" s2="37.6894" s3="45.3428" topspeed="261.71" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.4568</Lap>
+<Lap num="5" p="16" et="482.1399" s1="22.2727" s2="37.7657" topspeed="262.16" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<BestLapTime>105.4568</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Paulo Vieira#6425</Name>
+<Connected>1</Connected>
+<VehFile>31_25_WRT_FB7E8382.VEH</VehFile>
+<UpgradeCode>42080200 00000000 00000000 00000000</UpgradeCode>
+<VehName>The Bend Team WRT 2025 #31:BRZ</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>81</CarNumber>
+<TeamName>Paulo Vieira#6425</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>19</Position>
+<ClassPosition>11</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="19" et="--.---" topspeed="252.70" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="15" et="162.4600" s1="23.5981" s2="38.9210" s3="46.1125" topspeed="263.51" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">108.6315</Lap>
+<Lap num="3" p="14" et="271.0801" s1="22.5615" s2="37.9067" s3="45.4236" topspeed="264.86" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.8918</Lap>
+<Lap num="4" p="19" et="376.9800" topspeed="265.76" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.9853</Lap>
+<Lap num="5" p="21" et="482.9600" s1="22.5525" s2="37.7045" s3="47.7020" topspeed="265.31" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">107.9590</Lap>
+<Lap num="6" p="19" et="590.9199" s1="22.4337" s2="37.7155" s3="45.4220" topspeed="265.31" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.5711</Lap>
+<Lap num="7" p="19" et="696.5000" topspeed="258.55" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>105.5711</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Benjamin Rook</Name>
+<Connected>1</Connected>
+<VehFile>397_26_911GT3R.VEH</VehFile>
+<UpgradeCode>42080200 00000000 00000000 00000000</UpgradeCode>
+<VehName>911GT3R Custom Team 2026 #397</VehName>
+<Category>WEC 2026, GT3, Porsche 911 GT3 R LMGT3</Category>
+<CarType>Porsche 911 GT3 R LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>14</CarNumber>
+<TeamName>Benjamin Rook</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>20</Position>
+<ClassPosition>12</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="7" et="--.---" topspeed="249.09" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="6" et="147.2200" s1="23.1744" s2="38.7022" s3="45.5106" topspeed="260.80" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">107.3873</Lap>
+<Lap num="3" p="10" et="254.6201" s1="22.6973" s2="37.9168" s3="45.0412" topspeed="262.61" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.6553</Lap>
+<Lap num="4" p="15" et="360.2600" s1="22.1216" topspeed="263.51" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="5" p="17" et="413.6104" topspeed="222.07" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="6" p="18" et="493.1970" topspeed="252.25" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="7" p="19" et="617.0200" s1="22.2137" topspeed="263.51" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>105.6553</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>John Wainwright</Name>
+<Connected>1</Connected>
+<VehFile>397_25_LEXUS.VEH</VehFile>
+<UpgradeCode>42080200 00000000 00000000 00000000</UpgradeCode>
+<VehName>Lexus Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, Lexus RCF LMGT3</Category>
+<CarType>Lexus RCF LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>62</CarNumber>
+<TeamName>John Wainwright</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>21</Position>
+<ClassPosition>13</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="22" et="--.---" topspeed="250.44" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="11" et="172.7800" s1="22.9523" s2="38.4800" s3="45.8905" topspeed="260.80" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">107.3229</Lap>
+<Lap num="3" p="17" et="280.1001" s1="22.5125" s2="38.1404" s3="45.4469" topspeed="264.41" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">106.0998</Lap>
+<Lap num="4" p="19" et="386.2000" s1="22.3861" s2="38.0401" s3="45.3452" topspeed="265.31" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.7714</Lap>
+<Lap num="5" p="20" et="491.9800" topspeed="264.86" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="6" p="21" et="598.0200" s1="22.3409" s2="37.9159" s3="45.4001" topspeed="265.31" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.6569</Lap>
+<Lap num="7" p="21" et="703.6799" topspeed="256.75" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>105.6569</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Phil Hornsby</Name>
+<Connected>1</Connected>
+<VehFile>397_26_AMV.VEH</VehFile>
+<UpgradeCode>42080200 00000000 00000000 00000000</UpgradeCode>
+<VehName>AMR GT3 Custom Team 2026 #397</VehName>
+<Category>WEC 2026, GT3, Aston Martin Vantage AMR LMGT3</Category>
+<CarType>Aston Martin Vantage AMR LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>65</CarNumber>
+<TeamName>Phil Hornsby</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>22</Position>
+<ClassPosition>14</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="23" et="--.---" topspeed="165.76" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="3" et="94.7397" topspeed="253.60" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="3" p="22" et="232.9399" topspeed="265.31" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">109.2542</Lap>
+<Lap num="4" p="23" et="342.1799" s1="22.7741" s2="38.6886" s3="45.6386" topspeed="265.76" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">107.1013</Lap>
+<Lap num="5" p="22" et="449.2800" s1="22.9171" s2="38.2707" s3="45.4169" topspeed="265.76" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">106.6046</Lap>
+<Lap num="6" p="20" et="555.8999" s1="22.5970" s2="37.7614" s3="45.4110" topspeed="266.66" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.7694</Lap>
+<Lap num="7" p="20" et="661.6599" topspeed="265.76" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>105.7694</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Nauris Plavins</Name>
+<Connected>1</Connected>
+<VehFile>397_25_MCLAREN.VEH</VehFile>
+<UpgradeCode>84100400 00000000 00000000 00000000</UpgradeCode>
+<VehName>McLaren Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>292</CarNumber>
+<TeamName>Nauris Plavins</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>23</Position>
+<ClassPosition>15</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="14" et="--.---" topspeed="250.90" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="13" et="151.8799" s1="23.1528" s2="38.4823" s3="46.8153" topspeed="262.16" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">108.4504</Lap>
+<Lap num="3" p="16" et="260.3401" s1="22.7289" s2="38.1241" s3="46.0514" topspeed="263.51" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">106.9044</Lap>
+<Lap num="4" p="20" et="367.2400" s1="22.6415" s2="38.1181" s3="45.5853" topspeed="264.41" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">106.3448</Lap>
+<Lap num="5" p="22" et="473.5801" s1="23.2132" s2="38.2210" s3="45.5201" topspeed="264.86" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">106.9543</Lap>
+<Lap num="6" p="22" et="580.5400" s1="22.3314" topspeed="264.86" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>106.3448</BestLapTime>
+<Laps>6</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="6">PlayerControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Gareth Anderson</Name>
+<Connected>1</Connected>
+<VehFile>397_24_BMW.VEH</VehFile>
+<UpgradeCode>42080200 00000000 00000000 00000000</UpgradeCode>
+<VehName>BMW GT3 Custom Team #397</VehName>
+<Category>WEC 2024, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>95</CarNumber>
+<TeamName>Gareth Anderson</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>24</Position>
+<ClassPosition>16</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="19" et="--.---" topspeed="250.44" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="19" et="162.4800" topspeed="261.71" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="3" p="18" et="271.3601" s1="22.8127" s2="38.4363" s3="45.5598" topspeed="263.51" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">106.8089</Lap>
+<Lap num="4" p="22" et="378.1599" topspeed="265.31" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">106.7039</Lap>
+<Lap num="5" p="24" et="484.8601" s1="22.7824" s2="38.6674" topspeed="264.86" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<BestLapTime>106.7039</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Roydon Stapley</Name>
+<Connected>1</Connected>
+<VehFile>397_25_MCLAREN.VEH</VehFile>
+<UpgradeCode>84100400 00000000 00000000 00000000</UpgradeCode>
+<VehName>McLaren Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>45</CarNumber>
+<TeamName>Roydon Stapley</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>25</Position>
+<ClassPosition>17</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="25" et="--.---" topspeed="252.25" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="20" et="192.1001" s1="23.5640" s2="38.8725" s3="47.2056" topspeed="263.06" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">109.6421</Lap>
+<Lap num="3" p="24" et="301.7400" s1="23.0285" s2="38.5512" s3="46.3777" topspeed="263.51" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">107.9575</Lap>
+<Lap num="4" p="23" et="409.7000" s1="22.6624" s2="38.3041" s3="46.1266" topspeed="263.51" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">107.0931</Lap>
+<Lap num="5" p="23" et="516.7800" topspeed="265.76" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>107.0931</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Ryan Fox#2045</Name>
+<Connected>1</Connected>
+<VehFile>397_24_BMW.VEH</VehFile>
+<UpgradeCode>42080200 00000000 00000000 00000000</UpgradeCode>
+<VehName>BMW GT3 Custom Team #397</VehName>
+<Category>WEC 2024, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>305</CarNumber>
+<TeamName>Ryan Fox#2045</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>26</Position>
+<ClassPosition>18</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="26" et="--.---" topspeed="248.19" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="22" et="193.4399" s1="23.7862" s2="39.3151" s3="47.3103" topspeed="259.90" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">110.4116</Lap>
+<Lap num="3" p="25" et="303.8401" s1="23.2187" s2="38.7924" s3="46.4840" topspeed="262.16" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">108.4951</Lap>
+<Lap num="4" p="26" et="412.3401" s1="22.8991" s2="38.5518" s3="46.2855" topspeed="262.61" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">107.7363</Lap>
+<Lap num="5" p="26" et="520.0801" topspeed="258.55" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>107.7363</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Osian Horne-Edwards</Name>
+<Connected>1</Connected>
+<VehFile>397_25_LEXUS.VEH</VehFile>
+<UpgradeCode>42080200 00000000 00000000 00000000</UpgradeCode>
+<VehName>Lexus Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, Lexus RCF LMGT3</Category>
+<CarType>Lexus RCF LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>501</CarNumber>
+<TeamName>Osian Horne-Edwards</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>27</Position>
+<ClassPosition>19</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="28" et="--.---" topspeed="246.84" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="28" et="505.7200" s1="24.5573" s2="39.4544" s3="47.1078" topspeed="259.90" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">111.1196</Lap>
+<Lap num="3" p="27" et="616.8401" s1="22.9453" s2="38.9595" s3="46.7437" topspeed="263.51" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">108.6485</Lap>
+<BestLapTime>108.6485</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Daniel Zlatnik</Name>
+<Connected>1</Connected>
+<VehFile>397_25_911GT3R.VEH</VehFile>
+<UpgradeCode>42080200 00000000 00000000 00000000</UpgradeCode>
+<VehName>911GT3R Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, Porsche 911 GT3 R LMGT3</Category>
+<CarType>Porsche 911 GT3 R LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>981</CarNumber>
+<TeamName>Daniel Zlatnik</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>28</Position>
+<ClassPosition>20</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Lap num="1" p="20" et="--.---" topspeed="244.59" fcompound="1,Wet" rcompound="0,Medium" FL="1,Wet" FR="1,Wet" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="19" et="165.7000" s1="25.5174" s2="40.7419" s3="48.2645" topspeed="255.85" fcompound="1,Wet" rcompound="0,Medium" FL="1,Wet" FR="1,Wet" RL="0,Medium" RR="0,Medium">114.5238</Lap>
+<Lap num="3" p="27" et="280.2200" s1="24.3054" s2="40.6857" s3="47.7936" topspeed="256.30" fcompound="1,Wet" rcompound="0,Medium" FL="1,Wet" FR="1,Wet" RL="0,Medium" RR="0,Medium">112.7847</Lap>
+<Lap num="4" p="27" et="393.0000" topspeed="258.55" fcompound="1,Wet" rcompound="0,Medium" FL="1,Wet" FR="1,Wet" RL="0,Medium" RR="0,Medium">110.9094</Lap>
+<Lap num="5" p="27" et="503.9199" s1="25.1356" s2="40.4587" topspeed="258.55" fcompound="1,Wet" rcompound="0,Medium" FL="1,Wet" FR="1,Wet" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<BestLapTime>110.9094</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>gary newman</Name>
+<Connected>1</Connected>
+<VehFile>397_25_BMW.VEH</VehFile>
+<UpgradeCode>42080200 00000000 00000000 00000000</UpgradeCode>
+<VehName>BMW GT3 Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>7</CarNumber>
+<TeamName>gary newman</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>29</Position>
+<ClassPosition>21</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+</Driver>
+<Driver>
+<Name>Phil Andrews</Name>
+<Connected>1</Connected>
+<VehFile>31_24_WRT_6CBE4475.VEH</VehFile>
+<UpgradeCode>42080200 00000000 00000000 00000000</UpgradeCode>
+<VehName>Team WRT 2024 #31:WEC</VehName>
+<Category>WEC 2024, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>475</CarNumber>
+<TeamName>Phil Andrews</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>30</Position>
+<ClassPosition>22</ClassPosition>
+<LapRankIncludingDiscos>31</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+</Driver>
+</Qualify>
+</RaceResults>
+</rFactorXML>
