@@ -17,7 +17,7 @@
 //                <Lap num= p= et= s1= s2= s3= topspeed= rcompound= [pit="1"]>lap time</Lap> ...
 //       </Driver> ...
 
-const CLASS_LABELS = { Hyper: "Hypercar", GT3: "LMGT3" };
+const CLASS_LABELS = { Hyper: "Hypercar", GT3: "LMGT3", LMP2_ELMS: "LMP2" };
 
 // A lap counts towards "clean race pace" unless it is lap 1, a pit lap, the
 // lap after a pit lap (it contains the stop), has no time, or is slower than
