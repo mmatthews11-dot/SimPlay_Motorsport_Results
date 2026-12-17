@@ -49628,6 +49628,157 @@
           "hasMandatoryPitstopIssue": false
         }
       ]
+    },
+    {
+      "id": "261216_233435_R",
+      "game": "ACC",
+      "sourceFile": "261216_233435_R.json",
+      "category": "PROAM",
+      "sessionDate": "16 Dec",
+      "sessionType": "R",
+      "sessionName": "Race",
+      "trackName": "nurburgring_24h",
+      "serverName": "SimPlay Motorsport sponsored by Designed Manchester",
+      "raceWeekendIndex": 0,
+      "isWetSession": false,
+      "fastestLapDriver": "Matt Migga",
+      "fastestLapTime": "8:25.945",
+      "penaltyCount": 0,
+      "standings": [
+        {
+          "position": 1,
+          "classPosition": 1,
+          "driverClass": "Gold",
+          "raceNumber": 5,
+          "driver": "Matt Migga",
+          "allDrivers": [
+            "Matt Migga"
+          ],
+          "car": "Lamborghini Huracán SuperTrofeo EVO2 (GT3)",
+          "teamName": null,
+          "laps": 14,
+          "bestLap": "8:25.945",
+          "bestLapMs": 505945,
+          "lastLap": "8:30.092",
+          "referenceTimeMs": 7348172,
+          "gap": "-",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 2,
+          "classPosition": 1,
+          "driverClass": "Bronze",
+          "raceNumber": 338,
+          "driver": "Lukasz Kucharczyk",
+          "allDrivers": [
+            "Lukasz Kucharczyk"
+          ],
+          "car": "Lamborghini Huracán SuperTrofeo EVO2 (GT3)",
+          "teamName": null,
+          "laps": 14,
+          "bestLap": "8:32.747",
+          "bestLapMs": 512747,
+          "lastLap": "8:33.170",
+          "referenceTimeMs": 7355561,
+          "gap": "+7.389",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 3,
+          "classPosition": 1,
+          "driverClass": "Silver",
+          "raceNumber": 10,
+          "driver": "Jack Myers",
+          "allDrivers": [
+            "Jack Myers"
+          ],
+          "car": "Lamborghini Huracán SuperTrofeo EVO2 (GT3)",
+          "teamName": null,
+          "laps": 14,
+          "bestLap": "8:44.360",
+          "bestLapMs": 524360,
+          "lastLap": "8:58.807",
+          "referenceTimeMs": 7545869,
+          "gap": "+3:17.697",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 4,
+          "classPosition": 2,
+          "driverClass": "Silver",
+          "raceNumber": 419,
+          "driver": "Jozsef Jurasz",
+          "allDrivers": [
+            "Jozsef Jurasz"
+          ],
+          "car": "Lamborghini Huracán SuperTrofeo EVO2 (GT3)",
+          "teamName": null,
+          "laps": 13,
+          "bestLap": "8:42.515",
+          "bestLapMs": 522515,
+          "lastLap": "9:00.167",
+          "referenceTimeMs": 7323606,
+          "gap": "-",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 5,
+          "classPosition": 3,
+          "driverClass": "Silver",
+          "raceNumber": 4,
+          "driver": "Sandro Krupljan",
+          "allDrivers": [
+            "Sandro Krupljan"
+          ],
+          "car": "Lamborghini Huracán SuperTrofeo EVO2 (GT3)",
+          "teamName": null,
+          "laps": 11,
+          "bestLap": "8:54.745",
+          "bestLapMs": 534745,
+          "lastLap": "17:22.025",
+          "referenceTimeMs": 6860051,
+          "gap": "-",
+          "hasMandatoryPitstopIssue": false
+        },
+        {
+          "position": 6,
+          "classPosition": 2,
+          "driverClass": "Bronze",
+          "raceNumber": 296,
+          "driver": "Vladimirator Malarex",
+          "allDrivers": [
+            "Vladimirator Malarex"
+          ],
+          "car": "Lamborghini Huracán SuperTrofeo EVO2 (GT3)",
+          "teamName": null,
+          "laps": 9,
+          "bestLap": "9:13.730",
+          "bestLapMs": 553730,
+          "lastLap": "9:54.597",
+          "referenceTimeMs": 5369764,
+          "gap": "-",
+          "hasMandatoryPitstopIssue": true
+        },
+        {
+          "position": 7,
+          "classPosition": 4,
+          "driverClass": "Silver",
+          "raceNumber": 186,
+          "driver": "Gav Cherry-Moore",
+          "allDrivers": [
+            "Gav Cherry-Moore"
+          ],
+          "car": "Lamborghini Huracán SuperTrofeo EVO2 (GT3)",
+          "teamName": null,
+          "laps": 3,
+          "bestLap": "35791:23.647",
+          "bestLapMs": 2147483647,
+          "lastLap": "22:26.850",
+          "referenceTimeMs": 2500891,
+          "gap": "-",
+          "hasMandatoryPitstopIssue": true
+        }
+      ]
     }
   ],
   "processedFiles": [
@@ -51524,8 +51675,10 @@
     "261216_193557_FP.json",
     "261216_200610_FP.json",
     "261216_203638_FP.json",
-    "261216_210932_Q.json"
+    "261216_210932_Q.json",
+    "261216_233655_FP.json",
+    "261216_233435_R.json"
   ],
-  "lastSync": "2026-12-16T22:23:01.003Z",
+  "lastSync": "2026-12-17T02:38:06.183Z",
   "repulledFrom": "261000"
 }
